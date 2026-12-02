@@ -1,0 +1,10 @@
+# Actions in workflows are pinned to exact commit SHAs. Dependabot proposes newer ones once a month as one pull request.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

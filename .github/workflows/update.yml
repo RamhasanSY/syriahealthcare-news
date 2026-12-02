@@ -1,0 +1,72 @@
+name: Update news, jobs and directory
+
+on:
+  schedule:
+    # Twice daily: 06:17 and 18:17 UTC. Avoid the busy start of each hour.
+    - cron: "17 6,18 * * *"
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write           # needed to commit the updated JSON files
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
+        with:
+          ref: main
+          fetch-depth: 0
+          # The push token is not left in .git/config while scripts/update.py parses third-party feeds and pages;
+          # only the commit step below gets it.
+          persist-credentials: false
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate collector
+        run: python -m unittest discover -s tests -p 'test_*.py'
+
+      - name: Collect and filter
+        id: collect
+        continue-on-error: true
+        env:
+          # Optional: an approved ReliefWeb API appname (Settings → Secrets and variables → Actions → Variables).
+          RELIEFWEB_APPNAME: ${{ vars.RELIEFWEB_APPNAME }}
+        run: python scripts/update.py
+
+      - name: Commit changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git config user.name "syriahealthcare-bot"
+          git config user.email "actions@github.com"
+          git add data/news.json data/news.xml data/jobs.json data/jobs.xml data/status.json data/directory.json
+          if git diff --staged --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Update news, jobs and directory ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            # Only the new, unpublished bot commit is rebased.
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              sleep 5
+            done
+            echo "Could not push collected data after three attempts." >&2
+            exit 1
+          fi
+
+      - name: Report collection failure
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "A content section has no reachable sources. Only previously verified, unexpired records within the retention window remain. See source status above." >> "$GITHUB_STEP_SUMMARY"
+          exit 1

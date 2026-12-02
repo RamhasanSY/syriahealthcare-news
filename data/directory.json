@@ -1,0 +1,5470 @@
+{
+  "updated": "2026-12-02T20:34:35+00:00",
+  "source": "https://syriahc.com/",
+  "items": [
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "D.Giwan Ali ,Dentist",
+      "city": "Al-Hasakah",
+      "name_ar": "د.جوان علي علي - طبيب أسنان",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/dentists.html?q=D.Giwan%20Ali%20%2CDentist"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr.deljiyan othman",
+      "city": "Al-Hasakah",
+      "name_ar": "الدكتور دلجيان عثمان",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/dentists.html?q=Dr.deljiyan%20othman"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Marwan Ablahd",
+      "city": "Al-Hasakah",
+      "name_ar": "مروان ابلحد",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/dentists.html?q=Marwan%20Ablahd"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "حمد",
+      "city": "Al-Hasakah",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AD%D9%85%D8%AF"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "نوري",
+      "city": "Al-Hasakah",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/dentists.html?q=%D9%86%D9%88%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Razi Hospital",
+      "city": "Al-Hasakah",
+      "name_ar": "مشفى الرّازي",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Razi%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ber Kaver",
+      "city": "Al-Hasakah",
+      "name_ar": "Ber Kaver",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Ber%20Kaver"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Dar Al-shifaa",
+      "city": "Al-Hasakah",
+      "name_ar": "دار الشفاء",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Dar%20Al-shifaa"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Dar Shifaa",
+      "city": "Al-Hasakah",
+      "name_ar": "دار الشفاء",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Dar%20Shifaa"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Faraman Hospital",
+      "city": "Al-Hasakah",
+      "name_ar": "مشفى فرمان",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Faraman%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hospital \"Klinik\"",
+      "city": "Al-Hasakah",
+      "name_ar": "Hospital \"Klinik\"",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Hospital%20%22Klinik%22"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Khabat hospital",
+      "city": "Al-Hasakah",
+      "name_ar": "مشفى الطبي الجراحي",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Khabat%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Nafez",
+      "city": "Al-Hasakah",
+      "name_ar": "Nafez",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Nafez"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital",
+      "city": "Al-Hasakah",
+      "name_ar": "المستشفى الوطني",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Old National Hospital",
+      "city": "Al-Hasakah",
+      "name_ar": "المشفى الوطني القديم",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Old%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Rahma",
+      "city": "Al-Hasakah",
+      "name_ar": "الرحمة",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Rahma"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ras al-Ayn Hospital",
+      "city": "Al-Hasakah",
+      "name_ar": "مستشفى رأس العين",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Ras%20al-Ayn%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Rasulayn hospital",
+      "city": "Al-Hasakah",
+      "name_ar": "مستشفى رأس العين",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Rasulayn%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Xestexan salaam",
+      "city": "Al-Hasakah",
+      "name_ar": "Xestexan salaam",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=Xestexan%20salaam"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "الصحة المدرسية",
+      "city": "Al-Hasakah",
+      "name_ar": "الصحة المدرسية",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "شابو",
+      "city": "Al-Hasakah",
+      "name_ar": "شابو",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%B4%D8%A7%D8%A8%D9%88"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "عصام بغدي",
+      "city": "Al-Hasakah",
+      "name_ar": "عصام بغدي",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%B9%D8%B5%D8%A7%D9%85%20%D8%A8%D8%BA%D8%AF%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مخبر كلو",
+      "city": "Al-Hasakah",
+      "name_ar": "مخبر كلو",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%AE%D8%A8%D8%B1%20%D9%83%D9%84%D9%88"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الهلال الأحمر",
+      "city": "Al-Hasakah",
+      "name_ar": "مركز الهلال الأحمر",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز صحي",
+      "city": "Al-Hasakah",
+      "name_ar": "مركز صحي",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B5%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى السوري التخصصي",
+      "city": "Al-Hasakah",
+      "name_ar": "مستشفى السوري التخصصي",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف الخليج",
+      "city": "Al-Hasakah",
+      "name_ar": "مستوصف الخليج",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف هلاليه",
+      "city": "Al-Hasakah",
+      "name_ar": "مستوصف هلاليه",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D9%87%D9%84%D8%A7%D9%84%D9%8A%D9%87"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحكمة",
+      "city": "Al-Hasakah",
+      "name_ar": "مشفى الحكمة",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى السلام",
+      "city": "Al-Hasakah",
+      "name_ar": "مشفى السلام",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الكلمة",
+      "city": "Al-Hasakah",
+      "name_ar": "مشفى الكلمة",
+      "city_ar": "الحسكة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%83%D9%84%D9%85%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr. Roupen Kevorkian",
+      "city": "Aleppo",
+      "name_ar": "الدكتور روبين كيورك",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=Dr.%20Roupen%20Kevorkian"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Smile",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=Smile"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Swiss center",
+      "city": "Aleppo",
+      "name_ar": "مركز السويسري لزرع و تجميل الأسنان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=Swiss%20center"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "أكرم محمود خطاب PMCA",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A3%D9%83%D8%B1%D9%85%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%AE%D8%B7%D8%A7%D8%A8%20PMCA"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتور مجد كرم",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%85%D8%AC%D8%AF%20%D9%83%D8%B1%D9%85"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "العيادات السنية",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D9%86%D9%8A%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "العيادة السنية التجميلية Cosmetic dental clinic",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D9%8A%D9%84%D9%8A%D8%A9%20Cosmetic%20dental%20clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "د. عبد الرحمن أوبري",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF.%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A3%D9%88%D8%A8%D8%B1%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتورة روكان حاج عبدو",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D8%B1%D9%88%D9%83%D8%A7%D9%86%20%D8%AD%D8%A7%D8%AC%20%D8%B9%D8%A8%D8%AF%D9%88"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة طب الأسنان",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "محمد جمال كاشور",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%AD%D9%85%D8%AF%20%D8%AC%D9%85%D8%A7%D9%84%20%D9%83%D8%A7%D8%B4%D9%88%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Afrin Hospital",
+      "city": "Aleppo",
+      "name_ar": "Afrin Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Afrin%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al kalema Hospital",
+      "city": "Aleppo",
+      "name_ar": "مستشفى الكلمة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20kalema%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Nour Maternity Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى النور للتوليد",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Nour%20Maternity%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Razi Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الرازي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Razi%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al resala Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الرسالة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20resala%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Shahba Private Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الشهباء",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Shahba%20Private%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Watan Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الوطن الخاص",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Watan%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Amal Hospital",
+      "city": "Aleppo",
+      "name_ar": "Al-Amal Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Amal%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Kinana Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الكنانة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Kinana%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Shahbaa Radiology Center",
+      "city": "Aleppo",
+      "name_ar": "Al-Shahbaa Radiology Center",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Shahbaa%20Radiology%20Center"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Aleppo Hospital for Heart Disease and Surgery",
+      "city": "Aleppo",
+      "name_ar": "مستشفى حلب لأمراض وجراحة القلب",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Aleppo%20Hospital%20for%20Heart%20Disease%20and%20Surgery"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Aleppo University Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى حلب الجامعي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Aleppo%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Amir Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الأمير",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Amir%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Azez National Hospıtal",
+      "city": "Aleppo",
+      "name_ar": "Azez National Hospıtal",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Azez%20National%20Hosp%C4%B1tal"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Bashir Alajati Hospital",
+      "city": "Aleppo",
+      "name_ar": "Bashir Alajati Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Bashir%20Alajati%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Beauty Expert",
+      "city": "Aleppo",
+      "name_ar": "Beauty Expert",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Beauty%20Expert"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Charity Syria Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى سوريا الخيرية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Charity%20Syria%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "City Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى المدينة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=City%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Dabbit Hospital",
+      "city": "Aleppo",
+      "name_ar": "مستشفى ضبيط",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Dabbit%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Dr jawhar merai",
+      "city": "Aleppo",
+      "name_ar": "الدكتور جوهر مرعي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Dr%20jawhar%20merai"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "French-Syrian Hospital",
+      "city": "Aleppo",
+      "name_ar": "المشفى السوري الفرنسي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=French-Syrian%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Gulbenkian",
+      "city": "Aleppo",
+      "name_ar": "مشفى التوليد",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Gulbenkian"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hayat Hospital",
+      "city": "Aleppo",
+      "name_ar": "مستشفى الحياة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Hayat%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hope Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى اﻷمل",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Hope%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hospital",
+      "city": "Aleppo",
+      "name_ar": "Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ibn Khaldoun Mental Hospital",
+      "city": "Aleppo",
+      "name_ar": "Ibn Khaldoun Mental Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Ibn%20Khaldoun%20Mental%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "infirmary",
+      "city": "Aleppo",
+      "name_ar": "دار العجزة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=infirmary"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Italian Hospital",
+      "city": "Aleppo",
+      "name_ar": "Italian Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Italian%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Kindi Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الكندي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Kindi%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Kobane Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى فيينا",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Kobane%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Manbij National Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى منبج الوطني",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Manbij%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Martini Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى المارتيني",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Martini%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Military Hospital",
+      "city": "Aleppo",
+      "name_ar": "Military Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Military%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Modern Consulting Hospital",
+      "city": "Aleppo",
+      "name_ar": "مستشفى الاستشاري الحديث",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Modern%20Consulting%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "MRFS",
+      "city": "Aleppo",
+      "name_ar": "MRFS",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=MRFS"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital",
+      "city": "Aleppo",
+      "name_ar": "National Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Nuclear Medicine Center",
+      "city": "Aleppo",
+      "name_ar": "Nuclear Medicine Center",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Nuclear%20Medicine%20Center"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Saint Louis Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى القديس لويس(فريشو)",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Saint%20Louis%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Sakhur Medical Centre",
+      "city": "Aleppo",
+      "name_ar": "مستوصف الهلال الأحمر -الصاخور",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Sakhur%20Medical%20Centre"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Saloum hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى سلوم",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Saloum%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Sarc",
+      "city": "Aleppo",
+      "name_ar": "Sarc",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Sarc"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Shihan Hospital",
+      "city": "Aleppo",
+      "name_ar": "Shihan Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Shihan%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Syrian Arab Red Crescent",
+      "city": "Aleppo",
+      "name_ar": "الهلال الأحمر العربي السوري‎",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Syrian%20Arab%20Red%20Crescent"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Syrian Specialist Hospital",
+      "city": "Aleppo",
+      "name_ar": "Syrian Specialist Hospital",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Syrian%20Specialist%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Wise Hospital",
+      "city": "Aleppo",
+      "name_ar": "مشفى الحكمة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=Wise%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Çobanbey Hastanesi",
+      "city": "Aleppo",
+      "name_ar": "Çobanbey Hastanesi",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%C3%87obanbey%20Hastanesi"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "االمشفى الأهلي",
+      "city": "Aleppo",
+      "name_ar": "االمشفى الأهلي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "اسعاف مشفى الجامعة",
+      "city": "Aleppo",
+      "name_ar": "اسعاف مشفى الجامعة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D8%B3%D8%B9%D8%A7%D9%81%20%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "السلام",
+      "city": "Aleppo",
+      "name_ar": "السلام",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "الطوارئ",
+      "city": "Aleppo",
+      "name_ar": "الطوارئ",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "العيادات الخارجية",
+      "city": "Aleppo",
+      "name_ar": "العيادات الخارجية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "العيادات الشاملة",
+      "city": "Aleppo",
+      "name_ar": "العيادات الشاملة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "العيادة الخيرية",
+      "city": "Aleppo",
+      "name_ar": "العيادة الخيرية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المركز الصحي",
+      "city": "Aleppo",
+      "name_ar": "المركز الصحي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المستشفى الجامعي",
+      "city": "Aleppo",
+      "name_ar": "المستشفى الجامعي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المستشفى العسكري القديم",
+      "city": "Aleppo",
+      "name_ar": "المستشفى العسكري القديم",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المشفى الجديد",
+      "city": "Aleppo",
+      "name_ar": "المشفى الجديد",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المشفى الميداني",
+      "city": "Aleppo",
+      "name_ar": "المشفى الميداني",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المشفى الوطني",
+      "city": "Aleppo",
+      "name_ar": "المشفى الوطني",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "بناية العطر",
+      "city": "Aleppo",
+      "name_ar": "بناية العطر",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A8%D9%86%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B7%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "دار إستشفاء",
+      "city": "Aleppo",
+      "name_ar": "دار إستشفاء",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%AF%D8%A7%D8%B1%20%D8%A5%D8%B3%D8%AA%D8%B4%D9%81%D8%A7%D8%A1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "عيادة اسنان",
+      "city": "Aleppo",
+      "name_ar": "عيادة اسنان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "عيادة داخلية اطفال",
+      "city": "Aleppo",
+      "name_ar": "عيادة داخلية اطفال",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9%20%D8%A7%D8%B7%D9%81%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "عيادة طبية",
+      "city": "Aleppo",
+      "name_ar": "عيادة طبية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B7%D8%A8%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "قابلة قانونية",
+      "city": "Aleppo",
+      "name_ar": "قابلة قانونية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%82%D8%A7%D8%A8%D9%84%D8%A9%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز اللقاح",
+      "city": "Aleppo",
+      "name_ar": "مركز اللقاح",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%AD"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز جراحة القلب والأوعية",
+      "city": "Aleppo",
+      "name_ar": "مركز جراحة القلب والأوعية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D8%A8%20%D9%88%D8%A7%D9%84%D8%A3%D9%88%D8%B9%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز حلب لجراحة القلب",
+      "city": "Aleppo",
+      "name_ar": "مركز حلب لجراحة القلب",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%AD%D9%84%D8%A8%20%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D8%A8"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز لقاح أطفال",
+      "city": "Aleppo",
+      "name_ar": "مركز لقاح أطفال",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D9%84%D9%82%D8%A7%D8%AD%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الثدي",
+      "city": "Aleppo",
+      "name_ar": "مستشفى الثدي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AB%D8%AF%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الحكمة التخصصي",
+      "city": "Aleppo",
+      "name_ar": "مستشفى الحكمة التخصصي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الدكتور محمد ضبيط",
+      "city": "Aleppo",
+      "name_ar": "مستشفى الدكتور محمد ضبيط",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B6%D8%A8%D9%8A%D8%B7"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الفتح",
+      "city": "Aleppo",
+      "name_ar": "مستشفى الفتح",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%81%D8%AA%D8%AD"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى بشير آلاجاتي للتوليد",
+      "city": "Aleppo",
+      "name_ar": "مستشفى بشير آلاجاتي للتوليد",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A8%D8%B4%D9%8A%D8%B1%20%D8%A2%D9%84%D8%A7%D8%AC%D8%A7%D8%AA%D9%8A%20%D9%84%D9%84%D8%AA%D9%88%D9%84%D9%8A%D8%AF"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى فاعور",
+      "city": "Aleppo",
+      "name_ar": "مستشفى فاعور",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D9%81%D8%A7%D8%B9%D9%88%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف الأشرفية",
+      "city": "Aleppo",
+      "name_ar": "مستوصف الأشرفية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D8%B4%D8%B1%D9%81%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف الجلدية",
+      "city": "Aleppo",
+      "name_ar": "مستوصف الجلدية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%AC%D9%84%D8%AF%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف الزبدية",
+      "city": "Aleppo",
+      "name_ar": "مستوصف الزبدية",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%B2%D8%A8%D8%AF%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف المرجة",
+      "city": "Aleppo",
+      "name_ar": "مستوصف المرجة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف صلاح الدين",
+      "city": "Aleppo",
+      "name_ar": "مستوصف صلاح الدين",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مسجد شيخ محمدلي",
+      "city": "Aleppo",
+      "name_ar": "مسجد شيخ محمدلي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%D9%84%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مسفى الزرزور",
+      "city": "Aleppo",
+      "name_ar": "مسفى الزرزور",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D9%81%D9%89%20%D8%A7%D9%84%D8%B2%D8%B1%D8%B2%D9%88%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مسنوصف الجلاء",
+      "city": "Aleppo",
+      "name_ar": "مسنوصف الجلاء",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D9%86%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الأشرفية التخصصي",
+      "city": "Aleppo",
+      "name_ar": "مشفى الأشرفية التخصصي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D8%B4%D8%B1%D9%81%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الأطفال",
+      "city": "Aleppo",
+      "name_ar": "مشفى الأطفال",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الأمير",
+      "city": "Aleppo",
+      "name_ar": "مشفى الأمير",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الإحسان",
+      "city": "Aleppo",
+      "name_ar": "مشفى الإحسان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B3%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الإيمان التخصصي - أطفال نساء",
+      "city": "Aleppo",
+      "name_ar": "مشفى الإيمان التخصصي - أطفال نساء",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20-%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%D9%86%D8%B3%D8%A7%D8%A1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الاطفال",
+      "city": "Aleppo",
+      "name_ar": "مشفى الاطفال",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى التوليد",
+      "city": "Aleppo",
+      "name_ar": "مشفى التوليد",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AA%D9%88%D9%84%D9%8A%D8%AF"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحكمة",
+      "city": "Aleppo",
+      "name_ar": "مشفى الحكمة",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحميات",
+      "city": "Aleppo",
+      "name_ar": "مشفى الحميات",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%A7%D8%AA"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الرجاء",
+      "city": "Aleppo",
+      "name_ar": "مشفى الرجاء",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الرعاية الطبية(جمعية مكافحة السرطان)",
+      "city": "Aleppo",
+      "name_ar": "مشفى الرعاية الطبية(جمعية مكافحة السرطان)",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9%28%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86%29"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الزعيم",
+      "city": "Aleppo",
+      "name_ar": "مشفى الزعيم",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B2%D8%B9%D9%8A%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى السبيل التخصصي الجراحي",
+      "city": "Aleppo",
+      "name_ar": "مشفى السبيل التخصصي الجراحي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D8%A8%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى السلام",
+      "city": "Aleppo",
+      "name_ar": "مشفى السلام",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العريان",
+      "city": "Aleppo",
+      "name_ar": "مشفى العريان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العيون",
+      "city": "Aleppo",
+      "name_ar": "مشفى العيون",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العيون الوطني",
+      "city": "Aleppo",
+      "name_ar": "مشفى العيون الوطني",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الفرقان",
+      "city": "Aleppo",
+      "name_ar": "مشفى الفرقان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى القدس",
+      "city": "Aleppo",
+      "name_ar": "مشفى القدس",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%82%D8%AF%D8%B3"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الماجد التخصصي",
+      "city": "Aleppo",
+      "name_ar": "مشفى الماجد التخصصي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%A7%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المتخصص",
+      "city": "Aleppo",
+      "name_ar": "مشفى المتخصص",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%AA%D8%AE%D8%B5%D8%B5"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المستقبل",
+      "city": "Aleppo",
+      "name_ar": "مشفى المستقبل",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى النحاس",
+      "city": "Aleppo",
+      "name_ar": "مشفى النحاس",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D8%B3"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى النور للتوليد",
+      "city": "Aleppo",
+      "name_ar": "مشفى النور للتوليد",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%D9%84%D9%84%D8%AA%D9%88%D9%84%D9%8A%D8%AF"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الهلال الأحمر",
+      "city": "Aleppo",
+      "name_ar": "مشفى الهلال الأحمر",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الهلال الاحمر للاطفال",
+      "city": "Aleppo",
+      "name_ar": "مشفى الهلال الاحمر للاطفال",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1%20%D9%84%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى دار التوليد الحكومي",
+      "city": "Aleppo",
+      "name_ar": "مشفى دار التوليد الحكومي",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D9%88%D9%84%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى دار الشفاء",
+      "city": "Aleppo",
+      "name_ar": "مشفى دار الشفاء",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى زاهي أزرق",
+      "city": "Aleppo",
+      "name_ar": "مشفى زاهي أزرق",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B2%D8%A7%D9%87%D9%8A%20%D8%A3%D8%B2%D8%B1%D9%82"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى سلوم",
+      "city": "Aleppo",
+      "name_ar": "مشفى سلوم",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B3%D9%84%D9%88%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى شيحان",
+      "city": "Aleppo",
+      "name_ar": "مشفى شيحان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B4%D9%8A%D8%AD%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى عبد الوهاب الاغا العسكري",
+      "city": "Aleppo",
+      "name_ar": "مشفى عبد الوهاب الاغا العسكري",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A7%D8%BA%D8%A7%20%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى عثمان",
+      "city": "Aleppo",
+      "name_ar": "مشفى عثمان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى مظلوميان",
+      "city": "Aleppo",
+      "name_ar": "مشفى مظلوميان",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%85%D8%B8%D9%84%D9%88%D9%85%D9%8A%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى ميسلون",
+      "city": "Aleppo",
+      "name_ar": "مشفى ميسلون",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%85%D9%8A%D8%B3%D9%84%D9%88%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى نجم الدين سراج",
+      "city": "Aleppo",
+      "name_ar": "مشفى نجم الدين سراج",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%86%D8%AC%D9%85%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%B3%D8%B1%D8%A7%D8%AC"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "نقابة المعلمين",
+      "city": "Aleppo",
+      "name_ar": "نقابة المعلمين",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%86%D9%82%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Nizar Abou Assaf Dentist Liboratory",
+      "city": "As-Suwayda",
+      "name_ar": "مخبر نزار أبوعساف لصناعة و تجميل الأسنان",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/dentists.html?q=Nizar%20Abou%20Assaf%20Dentist%20Liboratory"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al 'Enaia Al-Khassa Hospital",
+      "city": "As-Suwayda",
+      "name_ar": "مشفى العناية الخاصة",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20%27Enaia%20Al-Khassa%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al mazraa hospital",
+      "city": "As-Suwayda",
+      "name_ar": "مشفى المزرعة",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20mazraa%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Salam Hospital",
+      "city": "As-Suwayda",
+      "name_ar": "مشفى السلام",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Salam%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Blood Bank",
+      "city": "As-Suwayda",
+      "name_ar": "بنك الدم",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=Blood%20Bank"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hospital of Shahba",
+      "city": "As-Suwayda",
+      "name_ar": "مستشفى شهبا",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=Hospital%20of%20Shahba"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Khalkhalah Health Center",
+      "city": "As-Suwayda",
+      "name_ar": "مركز خلخلة الصحي",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=Khalkhalah%20Health%20Center"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital of Salkhad",
+      "city": "As-Suwayda",
+      "name_ar": "مستشفى صلخد الوطني",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital%20of%20Salkhad"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Zaid Al Sharity Hospital",
+      "city": "As-Suwayda",
+      "name_ar": "مشفى زيد الشريطي",
+      "city_ar": "السويداء",
+      "url": "https://syriahc.com/hospitals.html?q=Zaid%20Al%20Sharity%20Hospital"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Al Bashir Dental Clinic",
+      "city": "Damascus",
+      "name_ar": "عيادة البشير السنية",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Al%20Bashir%20Dental%20Clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Artistry Dental & Cosmetic Clinics",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Artistry%20Dental%20%26%20Cosmetic%20Clinics"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr Arda Guiragossian",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr%20Arda%20Guiragossian"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr Honen Shabrouny",
+      "city": "Damascus",
+      "name_ar": "الدكتور حنين شبروني",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr%20Honen%20Shabrouny"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr Nabih Khurdaji",
+      "city": "Damascus",
+      "name_ar": "دكتور نبيه خردجي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr%20Nabih%20Khurdaji"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr. Mouhamad Al Adel",
+      "city": "Damascus",
+      "name_ar": "د. محمد العادل",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr.%20Mouhamad%20Al%20Adel"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr. Nisreen Taghlibi",
+      "city": "Damascus",
+      "name_ar": "د. نسرين تغلبي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr.%20Nisreen%20Taghlibi"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Ibrahim Turkmani",
+      "city": "Damascus",
+      "name_ar": "ابراهيم تركماني",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Ibrahim%20Turkmani"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "العيادة السنية الحديثة",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "العيادة السنية الحديثة",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "د وليد متري",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF%20%D9%88%D9%84%D9%8A%D8%AF%20%D9%85%D8%AA%D8%B1%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "د.صوفيا مشهدي \\د.اياد الصالح",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF.%D8%B5%D9%88%D9%81%D9%8A%D8%A7%20%D9%85%D8%B4%D9%87%D8%AF%D9%8A%20%5C%D8%AF.%D8%A7%D9%8A%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "دكتور معتز الخن",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%85%D8%B9%D8%AA%D8%B2%20%D8%A7%D9%84%D8%AE%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة طب وتجميل الاسنان",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B7%D8%A8%20%D9%88%D8%AA%D8%AC%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "محمد وسيم احمد النمر",
+      "city": "Damascus",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%AD%D9%85%D8%AF%20%D9%88%D8%B3%D9%8A%D9%85%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%86%D9%85%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Abbaseyeen Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى العباسيين",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Abbaseyeen%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ahmad Hameesh Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى الشهيد أحمد حاميش",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Ahmad%20Hameesh%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Andalus Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الأندلس",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Andalus%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Assadi Hospital",
+      "city": "Damascus",
+      "name_ar": "الأسدي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Assadi%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al kendy Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى الكندي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20kendy%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Madeena Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى المدينة",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Madeena%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Moujtahed Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى المجتهد",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Moujtahed%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Mouwasat Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى جمعية الموساة",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Mouwasat%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Rasheed Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الرشيد",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Rasheed%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Rawda Surgical Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الروضة الجراحي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Rawda%20Surgical%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Razi Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الرازي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Razi%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Zehrawi Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الزهراوي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Zehrawi%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-majd Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى المجد القدم",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al-majd%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Sham Surgical Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الشام الجراحي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Sham%20Surgical%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Shami Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى الشامي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Shami%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Badee Hospital",
+      "city": "Damascus",
+      "name_ar": "بديع حمودة الجراحي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Badee%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "birth hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى التوليد 29 أيار (الشرق)",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=birth%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Central Blood Bank",
+      "city": "Damascus",
+      "name_ar": "بنك الدم المركزي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Central%20Blood%20Bank"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Children's Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الأطفال",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Children%27s%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Damascus Hospital for Heart Diseases and Surgery",
+      "city": "Damascus",
+      "name_ar": "مستشفى دمشق لأمراض وجراحة القلب",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Damascus%20Hospital%20for%20Heart%20Diseases%20and%20Surgery"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Dar Al Shifaa",
+      "city": "Damascus",
+      "name_ar": "دار الشفاء",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Dar%20Al%20Shifaa"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Dermatology and Veneral Diseases Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى الأمراض الجلدية والزهمية",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Dermatology%20and%20Veneral%20Diseases%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ibn Nafees Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى ابن النفيس",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Ibn%20Nafees%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ibn Rushd Psychiatric Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى ابن رشد للأمراض النفسية",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Ibn%20Rushd%20Psychiatric%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Italian Hospital",
+      "city": "Damascus",
+      "name_ar": "المستشفى الإيطالي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Italian%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Military Hospital",
+      "city": "Damascus",
+      "name_ar": "المشفى العسكري",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Military%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Mouasat University Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى المواساة الجامعي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Mouasat%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National University Hospital",
+      "city": "Damascus",
+      "name_ar": "المستشفى الوطني الجامعي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=National%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Obstetrics & Gynaecology Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى التوليد",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Obstetrics%20%26%20Gynaecology%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Red Crescent",
+      "city": "Damascus",
+      "name_ar": "مشفى الهلال الأحمر",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Red%20Crescent"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Saint Louis Hospital",
+      "city": "Damascus",
+      "name_ar": "المستشفى الفرنسي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Saint%20Louis%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Syrian Arab Red Crescent",
+      "city": "Damascus",
+      "name_ar": "Syrian Arab Red Crescent",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Syrian%20Arab%20Red%20Crescent"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "The Martyr Fayez Halawa Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى الشهيد فايز حلاوة",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=The%20Martyr%20Fayez%20Halawa%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ummayad Hospital",
+      "city": "Damascus",
+      "name_ar": "مشفى أمية",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Ummayad%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Yafa Hospital",
+      "city": "Damascus",
+      "name_ar": "مستشفى يافا",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Yafa%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المشفى السوري التخصصي لأمراض جهاز الهضم",
+      "city": "Damascus",
+      "name_ar": "المشفى السوري التخصصي لأمراض جهاز الهضم",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D9%84%D8%A3%D9%85%D8%B1%D8%A7%D8%B6%20%D8%AC%D9%87%D8%A7%D8%B2%20%D8%A7%D9%84%D9%87%D8%B6%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "عيادة الدكتور خلدون",
+      "city": "Damascus",
+      "name_ar": "عيادة الدكتور خلدون",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%AE%D9%84%D8%AF%D9%88%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "لابل",
+      "city": "Damascus",
+      "name_ar": "لابل",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%84%D8%A7%D8%A8%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مجمع العثمان الطبي الخيري",
+      "city": "Damascus",
+      "name_ar": "مجمع العثمان الطبي الخيري",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مجمع الهدى الطبي",
+      "city": "Damascus",
+      "name_ar": "مجمع الهدى الطبي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%89%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مخبر أمانة للتشريح المرضي",
+      "city": "Damascus",
+      "name_ar": "مخبر أمانة للتشريح المرضي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%AE%D8%A8%D8%B1%20%D8%A3%D9%85%D8%A7%D9%86%D8%A9%20%D9%84%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%AD%20%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز أديب اللحام",
+      "city": "Damascus",
+      "name_ar": "مركز أديب اللحام",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A3%D8%AF%D9%8A%D8%A8%20%D8%A7%D9%84%D9%84%D8%AD%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الإغاثة والتنمي أر دي سي",
+      "city": "Damascus",
+      "name_ar": "مركز الإغاثة والتنمي أر دي سي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%20%D8%A3%D8%B1%20%D8%AF%D9%8A%20%D8%B3%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الروضة للعين والليزر",
+      "city": "Damascus",
+      "name_ar": "مركز الروضة للعين والليزر",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B1%D9%88%D8%B6%D8%A9%20%D9%84%D9%84%D8%B9%D9%8A%D9%86%20%D9%88%D8%A7%D9%84%D9%84%D9%8A%D8%B2%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الزهراء الطبي",
+      "city": "Damascus",
+      "name_ar": "مركز الزهراء الطبي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز السابع من نيسان الصحي-مستوصف",
+      "city": "Damascus",
+      "name_ar": "مركز السابع من نيسان الصحي-مستوصف",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%20%D9%85%D9%86%20%D9%86%D9%8A%D8%B3%D8%A7%D9%86%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الرشيد التخصصي",
+      "city": "Damascus",
+      "name_ar": "مستشفى الرشيد التخصصي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى العيون الجراحي",
+      "city": "Damascus",
+      "name_ar": "مستشفى العيون الجراحي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الفيحاء",
+      "city": "Damascus",
+      "name_ar": "مستشفى الفيحاء",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الفيحاء الأهلي",
+      "city": "Damascus",
+      "name_ar": "مستشفى الفيحاء الأهلي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى المزة العسكري",
+      "city": "Damascus",
+      "name_ar": "مستشفى المزة العسكري",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%B2%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى دمر",
+      "city": "Damascus",
+      "name_ar": "مستشفى دمر",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AF%D9%85%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف الشهيد كايد سليماني",
+      "city": "Damascus",
+      "name_ar": "مستوصف الشهيد كايد سليماني",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF%20%D9%83%D8%A7%D9%8A%D8%AF%20%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف جمعية الأعمال الخيرية",
+      "city": "Damascus",
+      "name_ar": "مستوصف جمعية الأعمال الخيرية",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف مي زيادة المدرسي",
+      "city": "Damascus",
+      "name_ar": "مستوصف مي زيادة المدرسي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D9%85%D9%8A%20%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الأماني الحديثة",
+      "city": "Damascus",
+      "name_ar": "مشفى الأماني الحديثة",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الأندلس",
+      "city": "Damascus",
+      "name_ar": "مشفى الأندلس",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الباسل سابقا",
+      "city": "Damascus",
+      "name_ar": "مشفى الباسل سابقا",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B3%D9%84%20%D8%B3%D8%A7%D8%A8%D9%82%D8%A7"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى البيروني الجامعي",
+      "city": "Damascus",
+      "name_ar": "مشفى البيروني الجامعي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B1%D9%88%D9%86%D9%8A%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى التوفيق‎",
+      "city": "Damascus",
+      "name_ar": "مشفى التوفيق‎",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AA%D9%88%D9%81%D9%8A%D9%82%E2%80%8E"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحكمة",
+      "city": "Damascus",
+      "name_ar": "مشفى الحكمة",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحياة",
+      "city": "Damascus",
+      "name_ar": "مشفى الحياة",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الدكتور عبد الرحمن عفان",
+      "city": "Damascus",
+      "name_ar": "مشفى الدكتور عبد الرحمن عفان",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%B9%D9%81%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الشام",
+      "city": "Damascus",
+      "name_ar": "مشفى الشام",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الشرق",
+      "city": "Damascus",
+      "name_ar": "مشفى الشرق",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الضياء الجراحي",
+      "city": "Damascus",
+      "name_ar": "مشفى الضياء الجراحي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الطب الجراحي",
+      "city": "Damascus",
+      "name_ar": "مشفى الطب الجراحي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العباسيين",
+      "city": "Damascus",
+      "name_ar": "مشفى العباسيين",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D9%8A%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العين والاذن",
+      "city": "Damascus",
+      "name_ar": "مشفى العين والاذن",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D9%86%20%D9%88%D8%A7%D9%84%D8%A7%D8%B0%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الغزالي",
+      "city": "Damascus",
+      "name_ar": "مشفى الغزالي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المنار الدولي",
+      "city": "Damascus",
+      "name_ar": "مشفى المنار الدولي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المهايني الحديث",
+      "city": "Damascus",
+      "name_ar": "مشفى المهايني الحديث",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%8A%D9%86%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المهايني القديمة",
+      "city": "Damascus",
+      "name_ar": "مشفى المهايني القديمة",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%8A%D9%86%D9%8A%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الهلال",
+      "city": "Damascus",
+      "name_ar": "مشفى الهلال",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى جراحة القلب الجامعي",
+      "city": "Damascus",
+      "name_ar": "مشفى جراحة القلب الجامعي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى حسن شيخ الأرض التخصصي",
+      "city": "Damascus",
+      "name_ar": "مشفى حسن شيخ الأرض التخصصي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%20%D8%B4%D9%8A%D8%AE%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى حمشو",
+      "city": "Damascus",
+      "name_ar": "مشفى حمشو",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AD%D9%85%D8%B4%D9%88"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى هشام سنان",
+      "city": "Damascus",
+      "name_ar": "مشفى هشام سنان",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%87%D8%B4%D8%A7%D9%85%20%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "معمر الحريري",
+      "city": "Daraa",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%B9%D9%85%D8%B1%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Amal Hospital",
+      "city": "Daraa",
+      "name_ar": "مستشفى الأمل الجراحي",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Amal%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Rahma",
+      "city": "Daraa",
+      "name_ar": "مركز الرحمة الطبي",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Rahma"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Daraa National Hospital",
+      "city": "Daraa",
+      "name_ar": "مستشفى درعا الوطني",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=Daraa%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Il Imam Nauaui Hospital",
+      "city": "Daraa",
+      "name_ar": "مستشفى الإمام النووي",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=Il%20Imam%20Nauaui%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Jasim Hospital",
+      "city": "Daraa",
+      "name_ar": "مستشفى جاسم العام",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=Jasim%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Nawa National Hospital",
+      "city": "Daraa",
+      "name_ar": "مستشفى نوى الوطني",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=Nawa%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Sharq Clinic",
+      "city": "Daraa",
+      "name_ar": "مستشفى الشرق",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=Sharq%20Clinic"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الصنمين الوطني",
+      "city": "Daraa",
+      "name_ar": "مستشفى الصنمين الوطني",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B5%D9%86%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحراك",
+      "city": "Daraa",
+      "name_ar": "مشفى الحراك",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%83"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Noor Hospital",
+      "city": "Deir ez-Zor",
+      "name_ar": "Al Noor Hospital",
+      "city_ar": "دير الزور",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Noor%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Deir Ezzor National Hospital",
+      "city": "Deir ez-Zor",
+      "name_ar": "مستشفى دير الزور الوطني",
+      "city_ar": "دير الزور",
+      "url": "https://syriahc.com/hospitals.html?q=Deir%20Ezzor%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Heart Hospital",
+      "city": "Deir ez-Zor",
+      "name_ar": "مستشفى القلب",
+      "city_ar": "دير الزور",
+      "url": "https://syriahc.com/hospitals.html?q=Heart%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Kasra National Hospital",
+      "city": "Deir ez-Zor",
+      "name_ar": "مشفى الكسرة الوطني",
+      "city_ar": "دير الزور",
+      "url": "https://syriahc.com/hospitals.html?q=Kasra%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى البوكمال العام",
+      "city": "Deir ez-Zor",
+      "name_ar": "مشفى البوكمال العام",
+      "city_ar": "دير الزور",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A8%D9%88%D9%83%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى السلام",
+      "city": "Deir ez-Zor",
+      "name_ar": "مشفى السلام",
+      "city_ar": "دير الزور",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى هجين العام",
+      "city": "Deir ez-Zor",
+      "name_ar": "مشفى هجين العام",
+      "city_ar": "دير الزور",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%87%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Cosmetic dental clinic",
+      "city": "Hama",
+      "name_ar": "العيادة السنية التجميلية، د. مصطفى حويجة",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=Cosmetic%20dental%20clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr. Ammar Adi",
+      "city": "Hama",
+      "name_ar": "الدكتور عمار عدي",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=Dr.%20Ammar%20Adi"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dt. Eyad Alahmad",
+      "city": "Hama",
+      "name_ar": "عيادة الدكتور إياد الأحمد",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=Dt.%20Eyad%20Alahmad"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dt. Moayyad Zakkar",
+      "city": "Hama",
+      "name_ar": "د. مؤيد زكار",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=Dt.%20Moayyad%20Zakkar"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتور احمد الكبريتي",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%8A%D8%AA%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتور عبد الباري بحري",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A%20%D8%A8%D8%AD%D8%B1%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتورة بثينة الحزواني",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D8%A8%D8%AB%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B2%D9%88%D8%A7%D9%86%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "د. بانة آفه",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF.%20%D8%A8%D8%A7%D9%86%D8%A9%20%D8%A2%D9%81%D9%87"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتور باسل عبود لزرع وتجميل الأسنان",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A8%D8%A7%D8%B3%D9%84%20%D8%B9%D8%A8%D9%88%D8%AF%20%D9%84%D8%B2%D8%B1%D8%B9%20%D9%88%D8%AA%D8%AC%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتور عبادة حويقة لطب وتجميل الأسنان",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%B9%D8%A8%D8%A7%D8%AF%D8%A9%20%D8%AD%D9%88%D9%8A%D9%82%D8%A9%20%D9%84%D8%B7%D8%A8%20%D9%88%D8%AA%D8%AC%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتورة أمامة سلطان",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D8%A3%D9%85%D8%A7%D9%85%D8%A9%20%D8%B3%D9%84%D8%B7%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتورة رانيه قنوت لطب الأسنان",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D8%B1%D8%A7%D9%86%D9%8A%D9%87%20%D9%82%D9%86%D9%88%D8%AA%20%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتورة منال الطرشة",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%85%D9%86%D8%A7%D9%84%20%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة د.بهيرة بشر بازرباشي",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF.%D8%A8%D9%87%D9%8A%D8%B1%D8%A9%20%D8%A8%D8%B4%D8%B1%20%D8%A8%D8%A7%D8%B2%D8%B1%D8%A8%D8%A7%D8%B4%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة د.عبدالله طبشي",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF.%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B7%D8%A8%D8%B4%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "كلارا للعناية بالأسنان CLARA DENTAL CARE",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D9%83%D9%84%D8%A7%D8%B1%D8%A7%20%D9%84%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20CLARA%20DENTAL%20CARE"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "مركز عرابي لطب الأسنان",
+      "city": "Hama",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A%20%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "AL-Hekma Hospital",
+      "city": "Hama",
+      "name_ar": "مشفى الحكمة",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=AL-Hekma%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Alammori hospital",
+      "city": "Hama",
+      "name_ar": "مستشفى العموري",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=Alammori%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Albadr hospital",
+      "city": "Hama",
+      "name_ar": "مستشفى البدر",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=Albadr%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hama Matornity and Children's Hospital",
+      "city": "Hama",
+      "name_ar": "مستشفى التوليد والأطفال بحماة",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=Hama%20Matornity%20and%20Children%27s%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hama University Hospital",
+      "city": "Hama",
+      "name_ar": "مستشفى حماة الجامعي",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=Hama%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Jub Ramleh Hospital",
+      "city": "Hama",
+      "name_ar": "مشفى جب رملة الأهلي",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=Jub%20Ramleh%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital Masyaf",
+      "city": "Hama",
+      "name_ar": "National Hospital Masyaf",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital%20Masyaf"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز عقارب الصحي",
+      "city": "Hama",
+      "name_ar": "مركز عقارب الصحي",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B9%D9%82%D8%A7%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى السلمية الوطني",
+      "city": "Hama",
+      "name_ar": "مستشفى السلمية الوطني",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%84%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الشققي",
+      "city": "Hama",
+      "name_ar": "مستشفى الشققي",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B4%D9%82%D9%82%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى المركز الطبي",
+      "city": "Hama",
+      "name_ar": "مستشفى المركز الطبي",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى حماة الوطني",
+      "city": "Hama",
+      "name_ar": "مستشفى حماة الوطني",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AD%D9%85%D8%A7%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف البارودية",
+      "city": "Hama",
+      "name_ar": "مستوصف البارودية",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D8%AF%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحوراني",
+      "city": "Hama",
+      "name_ar": "مشفى الحوراني",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%88%D8%B1%D8%A7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الريس",
+      "city": "Hama",
+      "name_ar": "مشفى الريس",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D9%8A%D8%B3"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى السلموني",
+      "city": "Hama",
+      "name_ar": "مشفى السلموني",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%84%D9%85%D9%88%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العيون والكحال",
+      "city": "Hama",
+      "name_ar": "مشفى العيون والكحال",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%83%D8%AD%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الفرج",
+      "city": "Hama",
+      "name_ar": "مشفى الفرج",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%81%D8%B1%D8%AC"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المحبة محردة",
+      "city": "Hama",
+      "name_ar": "مشفى المحبة محردة",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%AD%D8%A8%D8%A9%20%D9%85%D8%AD%D8%B1%D8%AF%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى جمعية البر",
+      "city": "Hama",
+      "name_ar": "مشفى جمعية البر",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى حيالين",
+      "city": "Hama",
+      "name_ar": "مشفى حيالين",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AD%D9%8A%D8%A7%D9%84%D9%8A%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى دير شميل",
+      "city": "Hama",
+      "name_ar": "مشفى دير شميل",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D9%8A%D8%B1%20%D8%B4%D9%85%D9%8A%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى سلمية التخصصي",
+      "city": "Hama",
+      "name_ar": "مشفى سلمية التخصصي",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B3%D9%84%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى مصياف الوطني",
+      "city": "Hama",
+      "name_ar": "مشفى مصياف الوطني",
+      "city_ar": "حماة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%85%D8%B5%D9%8A%D8%A7%D9%81%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Alsaleem Dental clinic",
+      "city": "Homs",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/dentists.html?q=Alsaleem%20Dental%20clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Smile dental Clinc",
+      "city": "Homs",
+      "name_ar": "مركز الابتسامة",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/dentists.html?q=Smile%20dental%20Clinc"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Smile Up Dental",
+      "city": "Homs",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/dentists.html?q=Smile%20Up%20Dental"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتور إياد بلول",
+      "city": "Homs",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A5%D9%8A%D8%A7%D8%AF%20%D8%A8%D9%84%D9%88%D9%84"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "حسان أشقر",
+      "city": "Homs",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AD%D8%B3%D8%A7%D9%86%20%D8%A3%D8%B4%D9%82%D8%B1"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتور غياث خوري",
+      "city": "Homs",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%BA%D9%8A%D8%A7%D8%AB%20%D8%AE%D9%88%D8%B1%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "غصن لتعويضات الأسنان",
+      "city": "Homs",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/dentists.html?q=%D8%BA%D8%B5%D9%86%20%D9%84%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Hosn hospital",
+      "city": "Homs",
+      "name_ar": "مشفى الحصن",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Hosn%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Mukharram Hospital",
+      "city": "Homs",
+      "name_ar": "مشفى المخرم",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Mukharram%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Shifaa Hospital",
+      "city": "Homs",
+      "name_ar": "مشفى الشفاء",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Shifaa%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "al-hareth hospital",
+      "city": "Homs",
+      "name_ar": "مشفى الحارث",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=al-hareth%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "ALNahda Hospital",
+      "city": "Homs",
+      "name_ar": "مشفى جمعية النهضة العربية",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=ALNahda%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Alnour Hospital",
+      "city": "Homs",
+      "name_ar": "مشفى النور",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Alnour%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "HOMS HOSPITAINER",
+      "city": "Homs",
+      "name_ar": "HOMS HOSPITAINER",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=HOMS%20HOSPITAINER"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Homs Military Hospital",
+      "city": "Homs",
+      "name_ar": "مشفى حمص العسكري",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Homs%20Military%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Homs University Hospital",
+      "city": "Homs",
+      "name_ar": "مستشفى حمص الجامعي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Homs%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Medical Surgical  Hospital -  AlZaeem",
+      "city": "Homs",
+      "name_ar": "مشفى الزعيم التخصصي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Medical%20Surgical%20%20Hospital%20-%20%20AlZaeem"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital in Al-Qaryatayn",
+      "city": "Homs",
+      "name_ar": "المستشفى الوطني بالقريتين",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital%20in%20Al-Qaryatayn"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital Sokhna",
+      "city": "Homs",
+      "name_ar": "المستشفى الوطني بالسخنة",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital%20Sokhna"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Pascual -safe beauty clinic",
+      "city": "Homs",
+      "name_ar": "باسكوال- العيادة التجميلية الآمنة",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=Pascual%20-safe%20beauty%20clinic"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "العيادات الشاملة (مشفى الباسل)",
+      "city": "Homs",
+      "name_ar": "العيادات الشاملة (مشفى الباسل)",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84%D8%A9%20%28%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B3%D9%84%29"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المشفى الأهلي التخصصي",
+      "city": "Homs",
+      "name_ar": "المشفى الأهلي التخصصي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المشفى العمالي",
+      "city": "Homs",
+      "name_ar": "المشفى العمالي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الرازي",
+      "city": "Homs",
+      "name_ar": "مستشفى الرازي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الرعاية الطبية",
+      "city": "Homs",
+      "name_ar": "مستشفى الرعاية الطبية",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى المزينة الخاص",
+      "city": "Homs",
+      "name_ar": "مستشفى المزينة الخاص",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى النهضة",
+      "city": "Homs",
+      "name_ar": "مستشفى النهضة",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى تلكلخ الوطني",
+      "city": "Homs",
+      "name_ar": "مستشفى تلكلخ الوطني",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AA%D9%84%D9%83%D9%84%D8%AE%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى جمعية باب السباع الخيرية",
+      "city": "Homs",
+      "name_ar": "مستشفى جمعية باب السباع الخيرية",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%B9%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى فركوح",
+      "city": "Homs",
+      "name_ar": "مستشفى فركوح",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D9%81%D8%B1%D9%83%D9%88%D8%AD"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف مناجم الصوانة",
+      "city": "Homs",
+      "name_ar": "مستوصف مناجم الصوانة",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D9%85%D9%86%D8%A7%D8%AC%D9%85%20%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D9%86%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الأهرام التخصصي",
+      "city": "Homs",
+      "name_ar": "مشفى الأهرام التخصصي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A3%D9%87%D8%B1%D8%A7%D9%85%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الاندلس الجامعي",
+      "city": "Homs",
+      "name_ar": "مشفى الاندلس الجامعي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A7%D9%86%D8%AF%D9%84%D8%B3%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الباسل",
+      "city": "Homs",
+      "name_ar": "مشفى الباسل",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B3%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحارث للعيون",
+      "city": "Homs",
+      "name_ar": "مشفى الحارث للعيون",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%AB%20%D9%84%D9%84%D8%B9%D9%8A%D9%88%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحياة",
+      "city": "Homs",
+      "name_ar": "مشفى الحياة",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الشاوي",
+      "city": "Homs",
+      "name_ar": "مشفى الشاوي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B4%D8%A7%D9%88%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الكندي",
+      "city": "Homs",
+      "name_ar": "مشفى الكندي",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المالك",
+      "city": "Homs",
+      "name_ar": "مشفى المالك",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المحطة",
+      "city": "Homs",
+      "name_ar": "مشفى المحطة",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الوطني",
+      "city": "Homs",
+      "name_ar": "مشفى الوطني",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الوليد للأطفال",
+      "city": "Homs",
+      "name_ar": "مشفى الوليد للأطفال",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF%20%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى بيسان",
+      "city": "Homs",
+      "name_ar": "مشفى بيسان",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A8%D9%8A%D8%B3%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى تدمر الوطني",
+      "city": "Homs",
+      "name_ar": "مشفى تدمر الوطني",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AA%D8%AF%D9%85%D8%B1%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى جمعية البر",
+      "city": "Homs",
+      "name_ar": "مشفى جمعية البر",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى حمص الكبير",
+      "city": "Homs",
+      "name_ar": "مشفى حمص الكبير",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AD%D9%85%D8%B5%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى مؤسسة الشهيد",
+      "city": "Homs",
+      "name_ar": "مشفى مؤسسة الشهيد",
+      "city_ar": "حمص",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Husam obaiden clinic",
+      "city": "Idlib",
+      "name_ar": "عيادة الدكتور حسام عبيدين",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/dentists.html?q=Husam%20obaiden%20clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Maxillofacial Surgery & Dental Implant Clinic",
+      "city": "Idlib",
+      "name_ar": "عيادة جراحة الوجه والفكين وزراعة الاسنان",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/dentists.html?q=Maxillofacial%20Surgery%20%26%20Dental%20Implant%20Clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "خالد الحسن",
+      "city": "Idlib",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A7%D9%84%D8%AD%D8%B3%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة د.قدور القاسم",
+      "city": "Idlib",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF.%D9%82%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Majd Hospital",
+      "city": "Idlib",
+      "name_ar": "مستشفى المجد",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Majd%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Mutlaq Hospital",
+      "city": "Idlib",
+      "name_ar": "مستشفى المطلق",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Mutlaq%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Jisr Hospital (Kidney)",
+      "city": "Idlib",
+      "name_ar": "مشفى الجسر (الكلاوي)",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Jisr%20Hospital%20%28Kidney%29"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-ZIRA'A hospital",
+      "city": "Idlib",
+      "name_ar": "مستشفى الزراعة",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Al-ZIRA%27A%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Alaiman",
+      "city": "Idlib",
+      "name_ar": "مشفى الإيمان",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Alaiman"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Alakaah",
+      "city": "Idlib",
+      "name_ar": "مشفى الإخاء",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Alakaah"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Alhekma Hospital",
+      "city": "Idlib",
+      "name_ar": "مشفى الحكمة",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Alhekma%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Atmeh Burn-Unit Hospital",
+      "city": "Idlib",
+      "name_ar": "Atmeh Burn-Unit Hospital",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Atmeh%20Burn-Unit%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Aziz Freij Pharmacy",
+      "city": "Idlib",
+      "name_ar": "Aziz Freij Pharmacy",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Aziz%20Freij%20Pharmacy"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hand and hand",
+      "city": "Idlib",
+      "name_ar": "مشفى هاند اند هاند للولادات",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Hand%20and%20hand"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Health Directorate",
+      "city": "Idlib",
+      "name_ar": "مديرية الصحة",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Health%20Directorate"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Idlib University Mustashfa",
+      "city": "Idlib",
+      "name_ar": "مستشفى إدلب الجامعي",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Idlib%20University%20Mustashfa"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Jisr al-Shughur Specialized Hospital",
+      "city": "Idlib",
+      "name_ar": "مشفى جسر الشغور التخصصي",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Jisr%20al-Shughur%20Specialized%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Kafar drian",
+      "city": "Idlib",
+      "name_ar": "مشفى كفردريان",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Kafar%20drian"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Kafr Bony PHCC",
+      "city": "Idlib",
+      "name_ar": "Kafr Bony PHCC",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Kafr%20Bony%20PHCC"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Surgical Specialist Mustashfa",
+      "city": "Idlib",
+      "name_ar": "مستشفى الجراحي التخصصي",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Surgical%20Specialist%20Mustashfa"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "University District Clinic",
+      "city": "Idlib",
+      "name_ar": "مستوصف حي الجامعة",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=University%20District%20Clinic"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "الايمان",
+      "city": "Idlib",
+      "name_ar": "الايمان",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%A7%D9%8A%D9%85%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "العماد",
+      "city": "Idlib",
+      "name_ar": "العماد",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الرعاية الصحية الأولية- سيما",
+      "city": "Idlib",
+      "name_ar": "مركز الرعاية الصحية الأولية- سيما",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A9-%20%D8%B3%D9%8A%D9%85%D8%A7"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف خان شيخون",
+      "city": "Idlib",
+      "name_ar": "مستوصف خان شيخون",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%AE%D8%A7%D9%86%20%D8%B4%D9%8A%D8%AE%D9%88%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الايمان التخصصي",
+      "city": "Idlib",
+      "name_ar": "مشفى الايمان التخصصي",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A7%D9%8A%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الدانا حريتان",
+      "city": "Idlib",
+      "name_ar": "مشفى الدانا حريتان",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AF%D8%A7%D9%86%D8%A7%20%D8%AD%D8%B1%D9%8A%D8%AA%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العماد التخصصي",
+      "city": "Idlib",
+      "name_ar": "مشفى العماد التخصصي",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى باب الهوى الحدودي",
+      "city": "Idlib",
+      "name_ar": "مشفى باب الهوى الحدودي",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%87%D9%88%D9%89%20%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى باريشا إختصاص عينية",
+      "city": "Idlib",
+      "name_ar": "مشفى باريشا إختصاص عينية",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A8%D8%A7%D8%B1%D9%8A%D8%B4%D8%A7%20%D8%A5%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%20%D8%B9%D9%8A%D9%86%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى دار الحكمة",
+      "city": "Idlib",
+      "name_ar": "مشفى دار الحكمة",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Smiley Dental clinic",
+      "city": "Latakia",
+      "name_ar": "هشام بياسي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/dentists.html?q=Smiley%20Dental%20clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدوماني",
+      "city": "Latakia",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%88%D9%85%D8%A7%D9%86%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "شموط",
+      "city": "Latakia",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B4%D9%85%D9%88%D8%B7"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Hikma Hospital",
+      "city": "Latakia",
+      "name_ar": "Al Hikma Hospital",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Hikma%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Tabiyat Hospital مشفى الطابيات الجراحي",
+      "city": "Latakia",
+      "name_ar": "Al Tabiyat Hospital مشفى الطابيات الجراحي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Tabiyat%20Hospital%20%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A8%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al University Hospital",
+      "city": "Latakia",
+      "name_ar": "مشفى الجامعي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Mrkazi Hospital",
+      "city": "Latakia",
+      "name_ar": "المشفى المركزي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Mrkazi%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Bahro hospital",
+      "city": "Latakia",
+      "name_ar": "Bahro hospital",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Bahro%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Childrens Hospital",
+      "city": "Latakia",
+      "name_ar": "مشفى الأطفال",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Childrens%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Darraj Hospital",
+      "city": "Latakia",
+      "name_ar": "مستشفى دراج",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Darraj%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hospital cancer treatment مشفى علاج السرطان",
+      "city": "Latakia",
+      "name_ar": "Hospital cancer treatment مشفى علاج السرطان",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Hospital%20cancer%20treatment%20%D9%85%D8%B4%D9%81%D9%89%20%D8%B9%D9%84%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Latakia University Hospital",
+      "city": "Latakia",
+      "name_ar": "مستشفى اللاذقية الجامعي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Latakia%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Lattakia Hospital for Heart Diseases and Surgery",
+      "city": "Latakia",
+      "name_ar": "مستشفى اللاذقية لأمراض وجراحة القلب",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Lattakia%20Hospital%20for%20Heart%20Diseases%20and%20Surgery"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Military Hospital",
+      "city": "Latakia",
+      "name_ar": "مشفى العسكري",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Military%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital in Qardaha",
+      "city": "Latakia",
+      "name_ar": "المستشفى الوطني بالقرداحة",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital%20in%20Qardaha"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital of Jableh",
+      "city": "Latakia",
+      "name_ar": "مشفى جبلة الوطني",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital%20of%20Jableh"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Yusuf Ali surgical Hospital",
+      "city": "Latakia",
+      "name_ar": "Yusuf Ali surgical Hospital",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=Yusuf%20Ali%20surgical%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "الصوفي",
+      "city": "Latakia",
+      "name_ar": "الصوفي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D8%B5%D9%88%D9%81%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الدعتور الطبي",
+      "city": "Latakia",
+      "name_ar": "مركز الدعتور الطبي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%AF%D8%B9%D8%AA%D9%88%D8%B1%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز صحي",
+      "city": "Latakia",
+      "name_ar": "مركز صحي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B5%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز صحي 1",
+      "city": "Latakia",
+      "name_ar": "مركز صحي 1",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B5%D8%AD%D9%8A%201"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى دراج",
+      "city": "Latakia",
+      "name_ar": "مستشفى دراج",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AF%D8%B1%D8%A7%D8%AC"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى سويد",
+      "city": "Latakia",
+      "name_ar": "مستشفى سويد",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%B3%D9%88%D9%8A%D8%AF"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف الشهيد نوار غسان يوسف",
+      "city": "Latakia",
+      "name_ar": "مستوصف الشهيد نوار غسان يوسف",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF%20%D9%86%D9%88%D8%A7%D8%B1%20%D8%BA%D8%B3%D8%A7%D9%86%20%D9%8A%D9%88%D8%B3%D9%81"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف عين اللبن",
+      "city": "Latakia",
+      "name_ar": "مستوصف عين اللبن",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D9%84%D8%A8%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الاسعد الجراحي",
+      "city": "Latakia",
+      "name_ar": "مشفى الاسعد الجراحي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%A7%D8%B3%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الرازي الجراحي الحديث",
+      "city": "Latakia",
+      "name_ar": "مشفى الرازي الجراحي الحديث",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى السيدة الجراحي - Al Sayyideh Hospital",
+      "city": "Latakia",
+      "name_ar": "مشفى السيدة الجراحي - Al Sayyideh Hospital",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A%20-%20Al%20Sayyideh%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الشهيد حمزه علي نوفل الوطني",
+      "city": "Latakia",
+      "name_ar": "مشفى الشهيد حمزه علي نوفل الوطني",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF%20%D8%AD%D9%85%D8%B2%D9%87%20%D8%B9%D9%84%D9%8A%20%D9%86%D9%88%D9%81%D9%84%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى العثمان الجراحي",
+      "city": "Latakia",
+      "name_ar": "مشفى العثمان الجراحي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الندى",
+      "city": "Latakia",
+      "name_ar": "مشفى الندى",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%86%D8%AF%D9%89"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى النور التخصصي",
+      "city": "Latakia",
+      "name_ar": "مشفى النور التخصصي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الياسمين الاسعافي",
+      "city": "Latakia",
+      "name_ar": "مشفى الياسمين الاسعافي",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%A7%D8%B3%D8%B9%D8%A7%D9%81%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى جبلة الوطني",
+      "city": "Latakia",
+      "name_ar": "مشفى جبلة الوطني",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AC%D8%A8%D9%84%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى خمزة علي نوفل الوطني",
+      "city": "Latakia",
+      "name_ar": "مشفى خمزة علي نوفل الوطني",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AE%D9%85%D8%B2%D8%A9%20%D8%B9%D9%84%D9%8A%20%D9%86%D9%88%D9%81%D9%84%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى زاهي أزرق العسكري",
+      "city": "Latakia",
+      "name_ar": "مشفى زاهي أزرق العسكري",
+      "city_ar": "اللاذقية",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B2%D8%A7%D9%87%D9%8A%20%D8%A3%D8%B2%D8%B1%D9%82%20%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Golan Naitonal hospital",
+      "city": "Quneitra",
+      "name_ar": "مستشفى الجولان الوطني",
+      "city_ar": "القنيطرة",
+      "url": "https://syriahc.com/hospitals.html?q=Golan%20Naitonal%20hospital"
+    },
+    {
+      "kind": "labs",
+      "type": "Medical laboratory",
+      "type_ar": "مخبر تحاليل طبية",
+      "name": "مخبر الأمين",
+      "city": "Raqqa",
+      "city_ar": "الرقة",
+      "url": "https://app.syriahc.com/lab?id=de8ef4fa-6559-4939-a909-113f4f546bb1",
+      "verified": true
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al furatr",
+      "city": "Raqqa",
+      "name_ar": "الفرات",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20furatr"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Tabqa National Hospital",
+      "city": "Raqqa",
+      "name_ar": "مشفى الطبقة الوطني",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Tabqa%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Alteb Alhadeth Hospital",
+      "city": "Raqqa",
+      "name_ar": "مشفى الطب الحديث",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=Alteb%20Alhadeth%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "National Hospital",
+      "city": "Raqqa",
+      "name_ar": "المشفى الوطني",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Obstetrics Hospital",
+      "city": "Raqqa",
+      "name_ar": "مشفى التوليد",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=Obstetrics%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Tell Abiad Hospital",
+      "city": "Raqqa",
+      "name_ar": "Tell Abiad Hospital",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=Tell%20Abiad%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "صيدلية عيسى الجاسم",
+      "city": "Raqqa",
+      "name_ar": "صيدلية عيسى الجاسم",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%B9%D9%8A%D8%B3%D9%89%20%D8%A7%D9%84%D8%AC%D8%A7%D8%B3%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز دبسي فرج الصحي",
+      "city": "Raqqa",
+      "name_ar": "مركز دبسي فرج الصحي",
+      "city_ar": "الرقة",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%AF%D8%A8%D8%B3%D9%8A%20%D9%81%D8%B1%D8%AC%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr. Ammar Shahadat",
+      "city": "Rif Dimashq",
+      "name_ar": "د. عمار الشحادات",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr.%20Ammar%20Shahadat"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr.Faiza Ahmad's dental clinic",
+      "city": "Rif Dimashq",
+      "name_ar": "عيادة الدكتورة فائزة أحمد للأسنان",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr.Faiza%20Ahmad%27s%20dental%20clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr.mohammed nabil altarshan",
+      "city": "Rif Dimashq",
+      "name_ar": "عيادة الدكتور محمد نبيل الطرشان لطب و تجميل الأسنان",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dr.mohammed%20nabil%20altarshan"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Mstr Smile clinic",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Mstr%20Smile%20clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتور مهند الخطيب",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%85%D9%87%D9%86%D8%AF%20%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "العيادة التخصصية - د. خالد الهبشة",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9%20-%20%D8%AF.%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A7%D9%84%D9%87%D8%A8%D8%B4%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "دكتور فادي لياس صائغ",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%81%D8%A7%D8%AF%D9%8A%20%D9%84%D9%8A%D8%A7%D8%B3%20%D8%B5%D8%A7%D8%A6%D8%BA"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "دكتورة حنان",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D8%AD%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الجمال التخصصية لطب الأسنان",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9%20%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة الدكتور صالح الشيخة",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%B5%D8%A7%D9%84%D8%AD%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "عيادة طب الأسنان التخصصية بإشراف د. خالد الهبشة",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9%20%D8%A8%D8%A5%D8%B4%D8%B1%D8%A7%D9%81%20%D8%AF.%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A7%D9%84%D9%87%D8%A8%D8%B4%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "مركز لطب الأستان",
+      "city": "Rif Dimashq",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D8%AA%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Hikma Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الحكمة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Hikma%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Baraeem Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى البراعم",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Baraeem%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-Biruni University Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مستشفى البيروني الجامعي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al-Biruni%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al-hasan hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الحسن",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Al-hasan%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Amani",
+      "city": "Rif Dimashq",
+      "name_ar": "اماني",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Amani"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Aroka Center | مركز أروكا الطبي",
+      "city": "Rif Dimashq",
+      "name_ar": "Aroka Center | مركز أروكا الطبي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Aroka%20Center%20%7C%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A3%D8%B1%D9%88%D9%83%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Badr hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى بدر",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Badr%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Deir Atiya's national Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى ديرعطية الوطني",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Deir%20Atiya%27s%20national%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ghada Private Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى غادة الخاصة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Ghada%20Private%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Hamdan Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مستشفى حمدان",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Hamdan%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Harasta military hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "Harasta military hospital",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Harasta%20military%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Ibn Sina Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "Ibn Sina Hospital",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Ibn%20Sina%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Khan al Qusayr",
+      "city": "Rif Dimashq",
+      "name_ar": "خان القصير",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Khan%20al%20Qusayr"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Mahjoub Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى محجوب",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Mahjoub%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Police Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مستشفى الشرطة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Police%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Qalamoon Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى القلمون",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Qalamoon%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Saydeh Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مستشفى السيدة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Saydeh%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Tishreen Military Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مستشفى تشرين العسكري",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Tishreen%20Military%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "unmarked",
+      "city": "Rif Dimashq",
+      "name_ar": "unmarked",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=unmarked"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Yahya Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى يحيى التخصصي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Yahya%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Yaman Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مستشفى اليمان",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Yaman%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المعهد التقاني الطبي",
+      "city": "Rif Dimashq",
+      "name_ar": "المعهد التقاني الطبي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF%20%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مجمع ضاحية قدسيا الطبي",
+      "city": "Rif Dimashq",
+      "name_ar": "مجمع ضاحية قدسيا الطبي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%AC%D9%85%D8%B9%20%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9%20%D9%82%D8%AF%D8%B3%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الامل الطبي",
+      "city": "Rif Dimashq",
+      "name_ar": "مركز الامل الطبي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الشفاء الطبي",
+      "city": "Rif Dimashq",
+      "name_ar": "مركز الشفاء الطبي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الكفرين الصحي",
+      "city": "Rif Dimashq",
+      "name_ar": "مركز الكفرين الصحي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%83%D9%81%D8%B1%D9%8A%D9%86%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى جبعدين",
+      "city": "Rif Dimashq",
+      "name_ar": "مستشفى جبعدين",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AC%D8%A8%D8%B9%D8%AF%D9%8A%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف اشرفية الوادي",
+      "city": "Rif Dimashq",
+      "name_ar": "مستوصف اشرفية الوادي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D8%B4%D8%B1%D9%81%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف القطيفة",
+      "city": "Rif Dimashq",
+      "name_ar": "مستوصف القطيفة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف الكسوة",
+      "city": "Rif Dimashq",
+      "name_ar": "مستوصف الكسوة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%83%D8%B3%D9%88%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستوصف سبينة",
+      "city": "Rif Dimashq",
+      "name_ar": "مستوصف سبينة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D9%88%D8%B5%D9%81%20%D8%B3%D8%A8%D9%8A%D9%86%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى التل",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى التل",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AA%D9%84"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحريري",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الحريري",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الراضي",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الراضي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B6%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الرجاء الجراحي",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الرجاء الجراحي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الرضوان",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الرضوان",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%B6%D9%88%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الرعاية الخاصة",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الرعاية الخاصة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الزهراء",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الزهراء",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى السلام",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى السلام",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الشيخ محمد ابن زايد الميداني Mohammed Ben Zayed field hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الشيخ محمد ابن زايد الميداني Mohammed Ben Zayed field hospital",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D8%A8%D9%86%20%D8%B2%D8%A7%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%20Mohammed%20Ben%20Zayed%20field%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الصفا",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الصفا",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B5%D9%81%D8%A7"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الفاتح",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الفاتح",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى القطيفة الوطني",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى القطيفة الوطني",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى القطيفة الوطنيQatif National Hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى القطيفة الوطنيQatif National Hospital",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8AQatif%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الكسوة",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى الكسوة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%83%D8%B3%D9%88%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى المليحة",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى المليحة",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D9%8A%D8%AD%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى النور",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى النور",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%86%D9%88%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى اليمان",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى اليمان",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%8A%D9%85%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى بدر",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى بدر",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A8%D8%AF%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى جرمانا الجراحي",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى جرمانا الجراحي",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AC%D8%B1%D9%85%D8%A7%D9%86%D8%A7%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى حمدان",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى حمدان",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AD%D9%85%D8%AF%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى داريا الوطني",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى داريا الوطني",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D8%A7%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى دوما",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى دوما",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D9%88%D9%85%D8%A7"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى دوما - المؤقت",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى دوما - المؤقت",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D9%88%D9%85%D8%A7%20-%20%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى رنكوس Rankous hospital",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى رنكوس Rankous hospital",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B1%D9%86%D9%83%D9%88%D8%B3%20Rankous%20hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى ضاحية قدسيا",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى ضاحية قدسيا",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9%20%D9%82%D8%AF%D8%B3%D9%8A%D8%A7"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى قطنا الوطني",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى قطنا الوطني",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%82%D8%B7%D9%86%D8%A7%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى محمد بن زايد الميداني",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى محمد بن زايد الميداني",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%B2%D8%A7%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى يبرود",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى يبرود",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D9%8A%D8%A8%D8%B1%D9%88%D8%AF"
+    },
+    {
+      "kind": "doctors",
+      "type": "Doctor",
+      "type_ar": "طبيب",
+      "name": "عثمان عبد الكريم ششة",
+      "city": "Tartus",
+      "city_ar": "طرطوس",
+      "specialty": "Psychiatry",
+      "specialty_ar": "طب نفسي",
+      "url": "https://app.syriahc.com/book?doctor=5f6199e0-e6b3-4549-ac6a-f866a6b947fe",
+      "verified": true
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dr Bashar Jarjous",
+      "city": "Tartus",
+      "name_ar": "د بشار جرجوس",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/dentists.html?q=Dr%20Bashar%20Jarjous"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Ilias Dentist",
+      "city": "Tartus",
+      "name_ar": "عيادة الياس ابراهيم للأسنان",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/dentists.html?q=Ilias%20Dentist"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Khalili Dental Clinic",
+      "city": "Tartus",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/dentists.html?q=Khalili%20Dental%20Clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتور نور الدين",
+      "city": "Tartus",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "الدكتورة غيداء سابا",
+      "city": "Tartus",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/dentists.html?q=%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D8%BA%D9%8A%D8%AF%D8%A7%D8%A1%20%D8%B3%D8%A7%D8%A8%D8%A7"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "د.احمد الوردية",
+      "city": "Tartus",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/dentists.html?q=%D8%AF.%D8%A7%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A%D8%A9"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "مركز سلوم التخصصي للطب الاسنان",
+      "city": "Tartus",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B3%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D9%84%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Andalus University Hospital",
+      "city": "Tartus",
+      "name_ar": "مشفى الأندلس الجامعي",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Andalus%20University%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Hekma Hospital",
+      "city": "Tartus",
+      "name_ar": "مستشفى الحكمة",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Hekma%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Kindy Hospital",
+      "city": "Tartus",
+      "name_ar": "مستشفى الكندي",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Kindy%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Mashreq Hospital",
+      "city": "Tartus",
+      "name_ar": "مشفى المشرق",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Mashreq%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Al Muna Hospital مشفى المنى",
+      "city": "Tartus",
+      "name_ar": "Al Muna Hospital مشفى المنى",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Al%20Muna%20Hospital%20%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D9%86%D9%89"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Baniyas National Hospital",
+      "city": "Tartus",
+      "name_ar": "مشفى بانياس الوطني",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Baniyas%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "children Hospital",
+      "city": "Tartus",
+      "name_ar": "مشفى الأطفال",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=children%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Dr. Youssef Al Hussein Fertility Center",
+      "city": "Tartus",
+      "name_ar": "مركز الدكتور يوسف الحسين للإخصاب",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Dr.%20Youssef%20Al%20Hussein%20Fertility%20Center"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Jouria Hospital",
+      "city": "Tartus",
+      "name_ar": "مستشفى جورية",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Jouria%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Pascual",
+      "city": "Tartus",
+      "name_ar": "باسكوال",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Pascual"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Red Crescent Authority",
+      "city": "Tartus",
+      "name_ar": "الهلال الاحمر",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Red%20Crescent%20Authority"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Safita Central Hospital",
+      "city": "Tartus",
+      "name_ar": "مشفى صافيتا المركزي",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Safita%20Central%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Speciality Radiology Center",
+      "city": "Tartus",
+      "name_ar": "مركز الأشعة التخصصي",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Speciality%20Radiology%20Center"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Syrian IVF Centre",
+      "city": "Tartus",
+      "name_ar": "Syrian IVF Centre",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Syrian%20IVF%20Centre"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Tartous National Hospital",
+      "city": "Tartus",
+      "name_ar": "المستشفى الوطني بطرطوس",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=Tartous%20National%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "المشفى العسكري",
+      "city": "Tartus",
+      "name_ar": "المشفى العسكري",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "اليازدية",
+      "city": "Tartus",
+      "name_ar": "اليازدية",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D8%A7%D9%84%D9%8A%D8%A7%D8%B2%D8%AF%D9%8A%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مركز الكورنيش الاسعافي",
+      "city": "Tartus",
+      "name_ar": "مركز الكورنيش الاسعافي",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%A7%D8%B3%D8%B9%D8%A7%D9%81%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى التوليد",
+      "city": "Tartus",
+      "name_ar": "مستشفى التوليد",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AA%D9%88%D9%84%D9%8A%D8%AF"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى الرازي",
+      "city": "Tartus",
+      "name_ar": "مستشفى الرازي",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الحياة",
+      "city": "Tartus",
+      "name_ar": "مشفى الحياة",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الدريكيش الوطني",
+      "city": "Tartus",
+      "name_ar": "مشفى الدريكيش الوطني",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%AF%D8%B1%D9%8A%D9%83%D9%8A%D8%B4%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الشيخ بدر",
+      "city": "Tartus",
+      "name_ar": "مشفى الشيخ بدر",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%A8%D8%AF%D8%B1"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الطب الحديث",
+      "city": "Tartus",
+      "name_ar": "مشفى الطب الحديث",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى القدموس الوطني",
+      "city": "Tartus",
+      "name_ar": "مشفى القدموس الوطني",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%82%D8%AF%D9%85%D9%88%D8%B3%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى الكندي",
+      "city": "Tartus",
+      "name_ar": "مشفى الكندي",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى سبة",
+      "city": "Tartus",
+      "name_ar": "مشفى سبة",
+      "city_ar": "طرطوس",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%B3%D8%A8%D8%A9"
+    }
+  ]
+}
