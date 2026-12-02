@@ -1,15 +1,11 @@
 name: Publish Syria Healthcare
 
 # Publishes syriahealthcare.com (jobs, news and the directory names) on GitHub Pages, after every push to main and after
-# every collection. SyriaHC (syriahc.com) lives in its own repository and is published by the company server.
+# every collection that found something new (update.yml starts it). SyriaHC (syriahc.com) lives in its own repository and is published by the company server.
 on:
   push:
     branches: [main]
   workflow_dispatch:
-  workflow_run:
-    workflows: [Update news, jobs and directory]
-    types: [completed]
-    branches: [main]
 
 permissions:
   contents: read
