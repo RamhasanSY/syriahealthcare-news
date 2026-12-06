@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-05T15:37:15+00:00",
-  "checked_at": "2026-12-05T15:37:15+00:00",
+  "updated": "2026-12-06T00:02:10+00:00",
+  "checked_at": "2026-12-06T00:02:10+00:00",
   "status": "partial",
   "items": [
+    {
+      "title": "الجمعية الطبية السورية البريطانية تكرّم أطباء عملوا في المشافي الميدانية خلال سنوات الثورة",
+      "title_ar": "الجمعية الطبية السورية البريطانية تكرّم أطباء عملوا في المشافي الميدانية خلال سنوات الثورة",
+      "language": "ar",
+      "url": "https://sana.sy/health/2654849/",
+      "published": "2026-12-05",
+      "source": "Syrian Arab News Agency (SANA) — Health",
+      "source_id": "sana-health",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "هيئة الطاقة الذرية تختتم دورة تدريبية حول التطبيقات البيولوجية والطبية",
       "title_ar": "هيئة الطاقة الذرية تختتم دورة تدريبية حول التطبيقات البيولوجية والطبية",
@@ -12,7 +28,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "دمشق",
@@ -28,7 +44,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -44,7 +60,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "دمشق",
@@ -60,7 +76,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دمشق",
@@ -76,10 +92,26 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دير الزور",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "قسم تفتيت الحصيات في مستشفى ابن رشد بحلب",
+      "title_ar": "قسم تفتيت الحصيات في مستشفى ابن رشد بحلب",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D9%82%D8%B3%D9%85-%D8%AA%D9%81%D8%AA%D9%8A%D8%AA-%D8%A7%D9%84%D8%AD%D8%B5%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D8%A8%D9%86-%D8%B1%D8%B4%D8%AF-%D8%A8%D8%AD%D9%84%D8%A8",
+      "published": "2026-12-03",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:46+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "حلب",
         "type": "publisher-headline"
       }
     },
@@ -92,7 +124,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "درعا",
@@ -108,7 +140,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "الرقة",
@@ -124,7 +156,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "درعا",
@@ -132,18 +164,18 @@
       }
     },
     {
-      "title": "قسم تفتيت الحصيات في مستشفى ابن رشد بحلب",
-      "title_ar": "قسم تفتيت الحصيات في مستشفى ابن رشد بحلب",
+      "title": "حملة التلقيح ضد شلل الأطفال في يومها الثالث بريف دير الزور الغربي",
+      "title_ar": "حملة التلقيح ضد شلل الأطفال في يومها الثالث بريف دير الزور الغربي",
       "language": "ar",
-      "url": "https://moh.gov.sy/news/%D9%82%D8%B3%D9%85-%D8%AA%D9%81%D8%AA%D9%8A%D8%AA-%D8%A7%D9%84%D8%AD%D8%B5%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D8%A8%D9%86-%D8%B1%D8%B4%D8%AF-%D8%A8%D8%AD%D9%84%D8%A8",
-      "published": "2026-12-03",
+      "url": "https://moh.gov.sy/news/%D8%AD%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D9%8A%D8%AD-%D8%B6%D8%AF-%D8%B4%D9%84%D9%84-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A",
+      "published": "2026-12-02",
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-05T00:56:40+00:00",
-      "topic": "hospitals",
+      "verified_at": "2026-12-06T00:01:46+00:00",
+      "topic": "public-health",
       "evidence": {
-        "geography": "حلب",
+        "geography": "دير الزور",
         "type": "publisher-headline"
       }
     },
@@ -156,7 +188,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دمشق",
@@ -172,7 +204,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "حمص",
@@ -188,7 +220,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "درعا",
@@ -204,7 +236,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "حمص",
@@ -220,7 +252,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "الرقة",
@@ -228,15 +260,15 @@
       }
     },
     {
-      "title": "حملة التلقيح ضد شلل الأطفال في يومها الثالث بريف دير الزور الغربي",
-      "title_ar": "حملة التلقيح ضد شلل الأطفال في يومها الثالث بريف دير الزور الغربي",
+      "title": "فرق التلقيح الجوّالة تواصل حملتها ضد شلل الأطفال",
+      "title_ar": "فرق التلقيح الجوّالة تواصل حملتها ضد شلل الأطفال",
       "language": "ar",
-      "url": "https://moh.gov.sy/news/%D8%AD%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D9%8A%D8%AD-%D8%B6%D8%AF-%D8%B4%D9%84%D9%84-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A",
-      "published": "2026-12-02",
+      "url": "https://moh.gov.sy/news/%D9%81%D8%B1%D9%82-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D9%8A%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%91%D8%A7%D9%84%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AD%D9%85%D9%84%D8%AA%D9%87%D8%A7-%D8%B6%D8%AF-%D8%B4%D9%84%D9%84-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84",
+      "published": "2026-12-01",
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-05T00:56:40+00:00",
+      "verified_at": "2026-12-06T00:01:46+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دير الزور",
@@ -252,7 +284,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "حماة",
@@ -268,138 +300,10 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "فرق التلقيح الجوّالة تواصل حملتها ضد شلل الأطفال",
-      "title_ar": "فرق التلقيح الجوّالة تواصل حملتها ضد شلل الأطفال",
-      "language": "ar",
-      "url": "https://moh.gov.sy/news/%D9%81%D8%B1%D9%82-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D9%8A%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%91%D8%A7%D9%84%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AD%D9%85%D9%84%D8%AA%D9%87%D8%A7-%D8%B6%D8%AF-%D8%B4%D9%84%D9%84-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84",
-      "published": "2026-12-01",
-      "source": "Syrian Ministry of Health",
-      "source_id": "sy-moh-news",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T00:56:40+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دير الزور",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "الصحة: لقاح الإنفلونزا الموسمية متوفر في عدد من ‏المراكز الصحية بالمحافظات ‏",
-      "title_ar": "الصحة: لقاح الإنفلونزا الموسمية متوفر في عدد من ‏المراكز الصحية بالمحافظات ‏",
-      "language": "ar",
-      "url": "https://sana.sy/health/2649927/",
-      "published": "2026-11-30",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "محاضرة توعوية بدمشق حول شلل الأطفال والوقاية منه‏",
-      "title_ar": "محاضرة توعوية بدمشق حول شلل الأطفال والوقاية منه‏",
-      "language": "ar",
-      "url": "https://sana.sy/health/2649891/",
-      "published": "2026-11-30",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "نقابة المهندسين تطلق برنامج «أمان المهندس» لعام 2027 لتعزيز الرعاية الصحية",
-      "title_ar": "نقابة المهندسين تطلق برنامج «أمان المهندس» لعام 2027 لتعزيز الرعاية الصحية",
-      "language": "ar",
-      "url": "https://sana.sy/locals/2649835/",
-      "published": "2026-11-30",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "إطلاق حملة لتلقيح 335 ألف طفل ضد شلل الأطفال في ديرالزور",
-      "title_ar": "إطلاق حملة لتلقيح 335 ألف طفل ضد شلل الأطفال في ديرالزور",
-      "language": "ar",
-      "url": "https://sana.sy/locals/2649656/",
-      "published": "2026-11-30",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "سوريا",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "وزارة الصحة تفتتح شعبة صفية للتمريض في ‏مشفى دوما الوطني بريف دمشق",
-      "title_ar": "وزارة الصحة تفتتح شعبة صفية للتمريض في ‏مشفى دوما الوطني بريف دمشق",
-      "language": "ar",
-      "url": "https://sana.sy/health/2649548/",
-      "published": "2026-11-30",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "hospitals",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "وزارة الصحة تطلق تقييماً لتطوير برنامج اللقاح الوطني",
-      "title_ar": "وزارة الصحة تطلق تقييماً لتطوير برنامج اللقاح الوطني",
-      "language": "ar",
-      "url": "https://sana.sy/health/2649523/",
-      "published": "2026-11-30",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "policy",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "Syria sustains urgent response to protect children from polio",
-      "title_en": "Syria sustains urgent response to protect children from polio",
-      "language": "en",
-      "url": "https://www.emro.who.int/syria/news/syria-sustains-urgent-response-to-protect-children-from-polio.html",
-      "published": "2026-11-30",
-      "source": "WHO — Syria office",
-      "source_id": "who-syria-news",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "Syria",
         "type": "publisher-headline"
       }
     },
@@ -412,7 +316,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-05T00:56:40+00:00",
+      "verified_at": "2026-12-06T00:01:46+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "دمشق",
@@ -428,7 +332,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-05T00:56:40+00:00",
+      "verified_at": "2026-12-06T00:01:46+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "سورية",
@@ -444,10 +348,122 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-05T00:56:40+00:00",
+      "verified_at": "2026-12-06T00:01:46+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دير الزور",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "Syria sustains urgent response to protect children from polio",
+      "title_en": "Syria sustains urgent response to protect children from polio",
+      "language": "en",
+      "url": "https://www.emro.who.int/syria/news/syria-sustains-urgent-response-to-protect-children-from-polio.html",
+      "published": "2026-11-30",
+      "source": "WHO — Syria office",
+      "source_id": "who-syria-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "Syria",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "الصحة: لقاح الإنفلونزا الموسمية متوفر في عدد من ‏المراكز الصحية بالمحافظات ‏",
+      "title_ar": "الصحة: لقاح الإنفلونزا الموسمية متوفر في عدد من ‏المراكز الصحية بالمحافظات ‏",
+      "language": "ar",
+      "url": "https://sana.sy/health/2649927/",
+      "published": "2026-11-30",
+      "source": "Syrian Arab News Agency (SANA) — Health",
+      "source_id": "sana-health",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "دمشق",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "محاضرة توعوية بدمشق حول شلل الأطفال والوقاية منه‏",
+      "title_ar": "محاضرة توعوية بدمشق حول شلل الأطفال والوقاية منه‏",
+      "language": "ar",
+      "url": "https://sana.sy/health/2649891/",
+      "published": "2026-11-30",
+      "source": "Syrian Arab News Agency (SANA) — Health",
+      "source_id": "sana-health",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "دمشق",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "نقابة المهندسين تطلق برنامج «أمان المهندس» لعام 2027 لتعزيز الرعاية الصحية",
+      "title_ar": "نقابة المهندسين تطلق برنامج «أمان المهندس» لعام 2027 لتعزيز الرعاية الصحية",
+      "language": "ar",
+      "url": "https://sana.sy/locals/2649835/",
+      "published": "2026-11-30",
+      "source": "Syrian Arab News Agency (SANA) — Health",
+      "source_id": "sana-health",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "دمشق",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "إطلاق حملة لتلقيح 335 ألف طفل ضد شلل الأطفال في ديرالزور",
+      "title_ar": "إطلاق حملة لتلقيح 335 ألف طفل ضد شلل الأطفال في ديرالزور",
+      "language": "ar",
+      "url": "https://sana.sy/locals/2649656/",
+      "published": "2026-11-30",
+      "source": "Syrian Arab News Agency (SANA) — Health",
+      "source_id": "sana-health",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "سوريا",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "وزارة الصحة تفتتح شعبة صفية للتمريض في ‏مشفى دوما الوطني بريف دمشق",
+      "title_ar": "وزارة الصحة تفتتح شعبة صفية للتمريض في ‏مشفى دوما الوطني بريف دمشق",
+      "language": "ar",
+      "url": "https://sana.sy/health/2649548/",
+      "published": "2026-11-30",
+      "source": "Syrian Arab News Agency (SANA) — Health",
+      "source_id": "sana-health",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "دمشق",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "وزارة الصحة تطلق تقييماً لتطوير برنامج اللقاح الوطني",
+      "title_ar": "وزارة الصحة تطلق تقييماً لتطوير برنامج اللقاح الوطني",
+      "language": "ar",
+      "url": "https://sana.sy/health/2649523/",
+      "published": "2026-11-30",
+      "source": "Syrian Arab News Agency (SANA) — Health",
+      "source_id": "sana-health",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:47+00:00",
+      "topic": "policy",
+      "evidence": {
+        "geography": "دمشق",
         "type": "publisher-headline"
       }
     },
@@ -460,10 +476,26 @@
       "source": "Syrian American Medical Society (SAMS)",
       "source_id": "sams-news",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:57+00:00",
+      "verified_at": "2026-12-06T00:01:45+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "وزير الصحة يبحث مع السفير السعودي تعزيز التعاون في القطاع الصحي",
+      "title_ar": "وزير الصحة يبحث مع السفير السعودي تعزيز التعاون في القطاع الصحي",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
+      "published": "2026-11-29",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-06T00:01:46+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "سورية",
         "type": "publisher-headline"
       }
     },
@@ -476,7 +508,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سوريا",
@@ -492,7 +524,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "حمص",
@@ -508,26 +540,10 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "وزير الصحة يبحث مع السفير السعودي تعزيز التعاون في القطاع الصحي",
-      "title_ar": "وزير الصحة يبحث مع السفير السعودي تعزيز التعاون في القطاع الصحي",
-      "language": "ar",
-      "url": "https://moh.gov.sy/news/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
-      "published": "2026-11-29",
-      "source": "Syrian Ministry of Health",
-      "source_id": "sy-moh-news",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T00:56:40+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "سورية",
         "type": "publisher-headline"
       }
     },
@@ -556,7 +572,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سوريا",
@@ -572,7 +588,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دمشق",
@@ -604,7 +620,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "دمشق",
@@ -668,7 +684,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "إدلب",
@@ -684,7 +700,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "إدلب",
@@ -700,7 +716,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "دمشق",
@@ -716,7 +732,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دمشق",
@@ -780,7 +796,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "دير الزور",
@@ -796,7 +812,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "policy",
       "evidence": {
         "geography": "دمشق",
@@ -812,7 +828,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "policy",
       "evidence": {
         "geography": "دمشق",
@@ -876,7 +892,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سوريا",
@@ -892,7 +908,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دير الزور",
@@ -908,7 +924,7 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سوريا",
@@ -940,26 +956,10 @@
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
       "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
+      "verified_at": "2026-12-06T00:01:47+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "درعا",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "تلقيح أكثر من 54 ألف طفل خلال حملة الاستجابة لشلل الأطفال في الميادين",
-      "title_ar": "تلقيح أكثر من 54 ألف طفل خلال حملة الاستجابة لشلل الأطفال في الميادين",
-      "language": "ar",
-      "url": "https://sana.sy/health/2640035/",
-      "published": "2026-11-19",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-05T15:35:59+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دير الزور",
         "type": "publisher-headline"
       }
     }
