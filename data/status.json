@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-09T20:55:25+00:00",
+  "checked_at": "2026-12-10T22:39:09+00:00",
   "sources": [
     {
       "id": "drc-jobs",
       "kind": "jobs",
       "state": "error",
-      "checked_at": "2026-12-09T20:55:11+00:00",
+      "checked_at": "2026-12-10T22:38:46+00:00",
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0
     },
@@ -13,7 +13,7 @@
       "id": "ida-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:22+00:00",
+      "checked_at": "2026-12-10T22:38:57+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -22,7 +22,7 @@
       "id": "ida-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:07+00:00",
+      "checked_at": "2026-12-10T22:38:42+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -31,25 +31,25 @@
       "id": "nrc-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:09+00:00",
-      "fetched": 20,
-      "accepted": 16,
+      "checked_at": "2026-12-10T22:38:43+00:00",
+      "fetched": 19,
+      "accepted": 15,
       "latest_published": "2026-12-09"
     },
     {
       "id": "reliefweb-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:09+00:00",
+      "checked_at": "2026-12-10T22:38:43+00:00",
       "fetched": 20,
       "accepted": 20,
-      "latest_published": "2026-12-09"
+      "latest_published": "2026-12-10"
     },
     {
       "id": "sams-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:25+00:00",
+      "checked_at": "2026-12-10T22:39:09+00:00",
       "fetched": 552,
       "accepted": 0,
       "latest_published": null
@@ -58,7 +58,7 @@
       "id": "sams-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:05+00:00",
+      "checked_at": "2026-12-10T22:38:39+00:00",
       "fetched": 10,
       "accepted": 3,
       "latest_published": "2026-11-29"
@@ -66,17 +66,16 @@
     {
       "id": "sana-health",
       "kind": "news",
-      "state": "ok",
-      "checked_at": "2026-12-09T20:55:07+00:00",
-      "fetched": 150,
-      "accepted": 97,
-      "latest_published": "2026-12-09"
+      "state": "error",
+      "checked_at": "2026-12-10T22:38:42+00:00",
+      "error": "mismatched tag: line 2, column 2",
+      "accepted": 0
     },
     {
       "id": "sarc-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:08+00:00",
+      "checked_at": "2026-12-10T22:38:42+00:00",
       "fetched": 10,
       "accepted": 1,
       "latest_published": "2026-10-29"
@@ -85,16 +84,16 @@
       "id": "sy-moh-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:06+00:00",
+      "checked_at": "2026-12-10T22:38:40+00:00",
       "fetched": 12,
       "accepted": 6,
-      "latest_published": "2026-12-07"
+      "latest_published": "2026-12-10"
     },
     {
       "id": "un-health",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:07+00:00",
+      "checked_at": "2026-12-10T22:38:42+00:00",
       "fetched": 30,
       "accepted": 0,
       "latest_published": null
@@ -102,17 +101,16 @@
     {
       "id": "uossm-news",
       "kind": "news",
-      "state": "ok",
-      "checked_at": "2026-12-09T20:55:07+00:00",
-      "fetched": 10,
-      "accepted": 0,
-      "latest_published": null
+      "state": "error",
+      "checked_at": "2026-12-10T22:38:47+00:00",
+      "error": "HTTP Error 500: Internal Server Error",
+      "accepted": 0
     },
     {
       "id": "who-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:06+00:00",
+      "checked_at": "2026-12-10T22:38:42+00:00",
       "fetched": 83,
       "accepted": 0,
       "latest_published": null
@@ -121,7 +119,7 @@
       "id": "who-syria-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-09T20:55:06+00:00",
+      "checked_at": "2026-12-10T22:38:42+00:00",
       "fetched": 10,
       "accepted": 3,
       "latest_published": "2026-11-30"

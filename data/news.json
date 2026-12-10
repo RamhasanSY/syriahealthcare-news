@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-09T20:55:25+00:00",
-  "checked_at": "2026-12-09T20:55:25+00:00",
-  "status": "ok",
+  "updated": "2026-12-10T22:39:09+00:00",
+  "checked_at": "2026-12-10T22:39:09+00:00",
+  "status": "partial",
   "items": [
+    {
+      "title": "وزارة الصحة تنظم ورشة عمل لعرض نتائج إعادة التخطيط الدقيق لبرنامج التلقيح الوطني",
+      "title_ar": "وزارة الصحة تنظم ورشة عمل لعرض نتائج إعادة التخطيط الدقيق لبرنامج التلقيح الوطني",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D9%88%D8%B1%D8%B4%D8%A9-%D8%B9%D9%85%D9%84-%D9%84%D8%B9%D8%B1%D8%B6-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D9%82-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D9%8A%D8%AD-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
+      "published": "2026-12-10",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-10T22:38:40+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "درعا",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "بطاقة تتجاوز 300 تحليل يومياً.. افتتاح مخبر إسعاف جديد في مشفى المواساة بدمشق",
       "title_ar": "بطاقة تتجاوز 300 تحليل يومياً.. افتتاح مخبر إسعاف جديد في مشفى المواساة بدمشق",
@@ -76,7 +92,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:06+00:00",
+      "verified_at": "2026-12-10T22:38:40+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "درعا",
@@ -92,7 +108,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:06+00:00",
+      "verified_at": "2026-12-10T22:38:40+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "درعا",
@@ -108,7 +124,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:06+00:00",
+      "verified_at": "2026-12-10T22:38:40+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "درعا",
@@ -124,7 +140,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:06+00:00",
+      "verified_at": "2026-12-10T22:38:40+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "درعا",
@@ -220,7 +236,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:06+00:00",
+      "verified_at": "2026-12-10T22:38:40+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "دمشق",
@@ -652,7 +668,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:06+00:00",
+      "verified_at": "2026-12-10T22:38:42+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
@@ -812,7 +828,7 @@
       "source": "Syrian American Medical Society (SAMS)",
       "source_id": "sams-news",
       "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:05+00:00",
+      "verified_at": "2026-12-10T22:38:39+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
@@ -944,22 +960,6 @@
       "topic": "public-health",
       "evidence": {
         "geography": "سوريا",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "ورشة عمل لوزارة الصحة تحدد متطلبات الحملة الوطنية للتلقيح ضد شلل الأطفال",
-      "title_ar": "ورشة عمل لوزارة الصحة تحدد متطلبات الحملة الوطنية للتلقيح ضد شلل الأطفال",
-      "language": "ar",
-      "url": "https://sana.sy/health/2645829/",
-      "published": "2026-11-26",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "workforce",
-      "evidence": {
-        "geography": "دمشق",
         "type": "publisher-headline"
       }
     }
