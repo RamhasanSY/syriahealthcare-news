@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-12T22:08:56+00:00",
-  "checked_at": "2026-12-12T22:08:56+00:00",
+  "updated": "2026-12-13T21:32:13+00:00",
+  "checked_at": "2026-12-13T21:32:13+00:00",
   "status": "partial",
   "items": [
+    {
+      "title": "وزير الصحة يبحث مع وفد قطري تطوير برنامج زراعة القوقعة وتعزيز الخبرات الطبية السورية",
+      "title_ar": "وزير الصحة يبحث مع وفد قطري تطوير برنامج زراعة القوقعة وتعزيز الخبرات الطبية السورية",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%88%D9%81%D8%AF-%D9%82%D8%B7%D8%B1%D9%8A-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D9%82%D8%B9%D8%A9-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9",
+      "published": "2026-12-10",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-13T21:30:56+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "تعزيز جودة الخدمات الصحية.. مستشفى منبج الوطني يوسّع أقسامه الحيوية ويحدّث تجهيزاته الطبية",
+      "title_ar": "تعزيز جودة الخدمات الصحية.. مستشفى منبج الوطني يوسّع أقسامه الحيوية ويحدّث تجهيزاته الطبية",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AC%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9..-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%85%D9%86%D8%A8%D8%AC-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D9%88%D8%B3%D9%91%D8%B9-%D8%A3%D9%82%D8%B3%D8%A7%D9%85%D9%87-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D9%88%D9%8A%D8%AD%D8%AF%D9%91%D8%AB-%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9",
+      "published": "2026-12-10",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-13T21:30:56+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "حلب",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "وزارة الصحة تنظم ورشة عمل لعرض نتائج إعادة التخطيط الدقيق لبرنامج التلقيح الوطني",
       "title_ar": "وزارة الصحة تنظم ورشة عمل لعرض نتائج إعادة التخطيط الدقيق لبرنامج التلقيح الوطني",
@@ -12,7 +44,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-12T22:08:36+00:00",
+      "verified_at": "2026-12-13T21:30:56+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "درعا",
@@ -92,7 +124,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-12T22:08:36+00:00",
+      "verified_at": "2026-12-13T21:30:56+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "درعا",
@@ -108,7 +140,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-12T22:08:36+00:00",
+      "verified_at": "2026-12-13T21:30:56+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "درعا",
@@ -828,7 +860,7 @@
       "source": "Syrian American Medical Society (SAMS)",
       "source_id": "sams-news",
       "verification_version": 2,
-      "verified_at": "2026-12-12T22:08:35+00:00",
+      "verified_at": "2026-12-13T21:30:54+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
@@ -925,38 +957,6 @@
       "source_id": "sana-health",
       "verification_version": 2,
       "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "سوريا",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "الصحة تبحث مع وفد البنك الدولي أولويات دعم جهود مكافحة شلل الأطفال",
-      "title_ar": "الصحة تبحث مع وفد البنك الدولي أولويات دعم جهود مكافحة شلل الأطفال",
-      "language": "ar",
-      "url": "https://sana.sy/health/2646720/",
-      "published": "2026-11-27",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "سوريا تشارك في ورشة إقليمية بالقاهرة لتعزيز الترصد البيئي والصحي لشلل الأطفال",
-      "title_ar": "سوريا تشارك في ورشة إقليمية بالقاهرة لتعزيز الترصد البيئي والصحي لشلل الأطفال",
-      "language": "ar",
-      "url": "https://sana.sy/locals/2646916/",
-      "published": "2026-11-27",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-11-28T15:33:27+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سوريا",

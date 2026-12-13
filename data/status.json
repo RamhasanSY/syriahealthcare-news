@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-12T22:08:56+00:00",
+  "checked_at": "2026-12-13T21:32:13+00:00",
   "sources": [
     {
       "id": "drc-jobs",
       "kind": "jobs",
       "state": "error",
-      "checked_at": "2026-12-12T22:08:42+00:00",
+      "checked_at": "2026-12-13T21:31:01+00:00",
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0
     },
@@ -13,7 +13,7 @@
       "id": "ida-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:56+00:00",
+      "checked_at": "2026-12-13T21:31:14+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -22,7 +22,7 @@
       "id": "ida-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:39+00:00",
+      "checked_at": "2026-12-13T21:30:57+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -31,16 +31,16 @@
       "id": "nrc-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:39+00:00",
-      "fetched": 17,
-      "accepted": 14,
-      "latest_published": "2026-12-09"
+      "checked_at": "2026-12-13T21:30:58+00:00",
+      "fetched": 20,
+      "accepted": 17,
+      "latest_published": "2026-12-13"
     },
     {
       "id": "reliefweb-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:40+00:00",
+      "checked_at": "2026-12-13T21:30:58+00:00",
       "fetched": 20,
       "accepted": 20,
       "latest_published": "2026-12-10"
@@ -49,7 +49,7 @@
       "id": "sams-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:38+00:00",
+      "checked_at": "2026-12-13T21:30:57+00:00",
       "fetched": 552,
       "accepted": 0,
       "latest_published": null
@@ -58,7 +58,7 @@
       "id": "sams-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:35+00:00",
+      "checked_at": "2026-12-13T21:30:54+00:00",
       "fetched": 10,
       "accepted": 3,
       "latest_published": "2026-11-29"
@@ -67,7 +67,7 @@
       "id": "sana-health",
       "kind": "news",
       "state": "error",
-      "checked_at": "2026-12-12T22:08:38+00:00",
+      "checked_at": "2026-12-13T21:30:57+00:00",
       "error": "mismatched tag: line 2, column 2",
       "accepted": 0
     },
@@ -75,25 +75,25 @@
       "id": "sarc-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:39+00:00",
+      "checked_at": "2026-12-13T21:30:58+00:00",
       "fetched": 10,
-      "accepted": 1,
-      "latest_published": "2026-10-29"
+      "accepted": 0,
+      "latest_published": null
     },
     {
       "id": "sy-moh-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:36+00:00",
+      "checked_at": "2026-12-13T21:30:56+00:00",
       "fetched": 12,
-      "accepted": 6,
+      "accepted": 5,
       "latest_published": "2026-12-10"
     },
     {
       "id": "un-health",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:38+00:00",
+      "checked_at": "2026-12-13T21:30:57+00:00",
       "fetched": 30,
       "accepted": 0,
       "latest_published": null
@@ -102,7 +102,7 @@
       "id": "uossm-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:37+00:00",
+      "checked_at": "2026-12-13T21:30:56+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -111,7 +111,7 @@
       "id": "who-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-12T22:08:38+00:00",
+      "checked_at": "2026-12-13T21:30:57+00:00",
       "fetched": 83,
       "accepted": 0,
       "latest_published": null
@@ -119,11 +119,10 @@
     {
       "id": "who-syria-news",
       "kind": "news",
-      "state": "ok",
-      "checked_at": "2026-12-12T22:08:40+00:00",
-      "fetched": 10,
-      "accepted": 3,
-      "latest_published": "2026-11-30"
+      "state": "error",
+      "checked_at": "2026-12-13T21:32:13+00:00",
+      "error": "The read operation timed out",
+      "accepted": 0
     }
   ],
   "version": 2
