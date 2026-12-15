@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:32:16+00:00",
+  "updated": "2026-12-15T01:37:28+00:00",
   "source": "https://syriahc.com/",
   "items": [
     {
@@ -1996,6 +1996,16 @@
       "kind": "hospitals",
       "type": "Hospital or clinic",
       "type_ar": "مشفى أو عيادة",
+      "name": "Alhadi medical center",
+      "city": "Damascus",
+      "name_ar": "مجمع الهدى الطبي",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=Alhadi%20medical%20center"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
       "name": "Badee Hospital",
       "city": "Damascus",
       "name_ar": "بديع حمودة الجراحي",
@@ -2231,16 +2241,6 @@
       "name_ar": "مجمع العثمان الطبي الخيري",
       "city_ar": "دمشق",
       "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A"
-    },
-    {
-      "kind": "hospitals",
-      "type": "Hospital or clinic",
-      "type_ar": "مشفى أو عيادة",
-      "name": "مجمع الهدى الطبي",
-      "city": "Damascus",
-      "name_ar": "مجمع الهدى الطبي",
-      "city_ar": "دمشق",
-      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%89%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
     },
     {
       "kind": "hospitals",
