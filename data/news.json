@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T13:00:08+00:00",
-  "checked_at": "2026-12-17T13:00:08+00:00",
+  "updated": "2026-12-17T22:03:19+00:00",
+  "checked_at": "2026-12-17T22:03:19+00:00",
   "status": "partial",
   "items": [
     {
@@ -12,7 +12,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:51+00:00",
+      "verified_at": "2026-12-17T22:02:59+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "حلب",
@@ -28,7 +28,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:51+00:00",
+      "verified_at": "2026-12-17T22:02:59+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سورية",
@@ -44,7 +44,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:51+00:00",
+      "verified_at": "2026-12-17T22:02:59+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "سورية",
@@ -60,7 +60,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:51+00:00",
+      "verified_at": "2026-12-17T22:02:59+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -76,7 +76,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:51+00:00",
+      "verified_at": "2026-12-17T22:02:59+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "سورية",
@@ -92,7 +92,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:51+00:00",
+      "verified_at": "2026-12-17T22:02:59+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -108,7 +108,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:51+00:00",
+      "verified_at": "2026-12-17T22:02:59+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دمشق",
@@ -812,7 +812,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T12:59:50+00:00",
+      "verified_at": "2026-12-17T22:03:00+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
