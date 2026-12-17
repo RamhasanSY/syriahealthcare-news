@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-17T00:03:35+00:00",
-  "checked_at": "2026-12-17T00:03:35+00:00",
+  "updated": "2026-12-17T13:00:08+00:00",
+  "checked_at": "2026-12-17T13:00:08+00:00",
   "status": "partial",
   "items": [
+    {
+      "title": "افتتاح مركزي كنسبا وقساطل حلب لتعزيز الرعاية الصحية بريف اللاذقية",
+      "title_ar": "افتتاح مركزي كنسبا وقساطل حلب لتعزيز الرعاية الصحية بريف اللاذقية",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%83%D9%86%D8%B3%D8%A8%D8%A7-%D9%88%D9%82%D8%B3%D8%A7%D8%B7%D9%84-%D8%AD%D9%84%D8%A8-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%A8%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%84%D8%A7%D8%B0%D9%82%D9%8A%D8%A9",
+      "published": "2026-12-17",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-17T12:59:51+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "حلب",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "ضمن حملة \"سورية تنمو بأبنائها\"",
+      "title_ar": "ضمن حملة \"سورية تنمو بأبنائها\"",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%B6%D9%85%D9%86-%D8%AD%D9%85%D9%84%D8%A9-%22%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D9%86%D9%85%D9%88-%D8%A8%D8%A3%D8%A8%D9%86%D8%A7%D8%A6%D9%87%D8%A7%22",
+      "published": "2026-12-16",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-17T12:59:51+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "ورشة تدريبية لتعزيز تطبيق اللوائح الصحية الدولية (2005)",
+      "title_ar": "ورشة تدريبية لتعزيز تطبيق اللوائح الصحية الدولية (2005)",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D9%88%D8%B1%D8%B4%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A6%D8%AD-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%282005%29",
+      "published": "2026-12-16",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-17T12:59:51+00:00",
+      "topic": "workforce",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "إطلاق الدبلوم المهني في القيادة والإدارة للكوادر الإدارية في المستشفيات السورية",
       "title_ar": "إطلاق الدبلوم المهني في القيادة والإدارة للكوادر الإدارية في المستشفيات السورية",
@@ -12,7 +60,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T00:03:12+00:00",
+      "verified_at": "2026-12-17T12:59:51+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -28,7 +76,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T00:03:12+00:00",
+      "verified_at": "2026-12-17T12:59:51+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "سورية",
@@ -44,7 +92,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T00:03:12+00:00",
+      "verified_at": "2026-12-17T12:59:51+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -60,7 +108,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T00:03:12+00:00",
+      "verified_at": "2026-12-17T12:59:51+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دمشق",
@@ -764,7 +812,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-17T00:03:14+00:00",
+      "verified_at": "2026-12-17T12:59:50+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
@@ -912,54 +960,6 @@
       "topic": "public-health",
       "evidence": {
         "geography": "دير الزور",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "SANA: Syria holds medical symposium on diabetes treatment and care in cooperation with SAMS",
-      "title_en": "SANA: Syria holds medical symposium on diabetes treatment and care in cooperation with SAMS",
-      "language": "en",
-      "url": "https://sams-usa.net/sana-syria-holds-medical-symposium-on-diabetes-treatment-and-care-in-cooperation-with-sams/",
-      "published": "2026-11-29",
-      "source": "Syrian American Medical Society (SAMS)",
-      "source_id": "sams-news",
-      "verification_version": 2,
-      "verified_at": "2026-12-17T00:03:11+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "Syria",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "وزير الصحة يبحث مع السفير السعودي تطوير المشاريع التنموية الطبية في سوريا",
-      "title_ar": "وزير الصحة يبحث مع السفير السعودي تطوير المشاريع التنموية الطبية في سوريا",
-      "language": "ar",
-      "url": "https://sana.sy/health/2648353/",
-      "published": "2026-11-29",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "سوريا",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "التغذية والعلاج والوقاية.. محاور يوم علمي لمرضى السكري في جامعة حمص",
-      "title_ar": "التغذية والعلاج والوقاية.. محاور يوم علمي لمرضى السكري في جامعة حمص",
-      "language": "ar",
-      "url": "https://sana.sy/health/2648271/",
-      "published": "2026-11-29",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "حمص",
         "type": "publisher-headline"
       }
     }

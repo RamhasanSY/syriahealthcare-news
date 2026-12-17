@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:03:37+00:00",
+  "updated": "2026-12-17T13:00:11+00:00",
   "source": "https://syriahc.com/",
   "items": [
     {
@@ -2710,6 +2710,16 @@
       "name_ar": "مستشفى الصنمين الوطني",
       "city_ar": "درعا",
       "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D8%B5%D9%86%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مستشفى رسل",
+      "city": "Daraa",
+      "name_ar": "مستشفى رسل",
+      "city_ar": "درعا",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%B1%D8%B3%D9%84"
     },
     {
       "kind": "hospitals",
