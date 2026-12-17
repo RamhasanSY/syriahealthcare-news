@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-16T17:14:03+00:00",
-  "checked_at": "2026-12-16T17:14:03+00:00",
+  "updated": "2026-12-17T00:03:35+00:00",
+  "checked_at": "2026-12-17T00:03:35+00:00",
   "status": "partial",
   "items": [
+    {
+      "title": "إطلاق الدبلوم المهني في القيادة والإدارة للكوادر الإدارية في المستشفيات السورية",
+      "title_ar": "إطلاق الدبلوم المهني في القيادة والإدارة للكوادر الإدارية في المستشفيات السورية",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9",
+      "published": "2026-12-16",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-17T00:03:12+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "وزارة الصحة تُطلق تدريباً لإعداد مدربين على برنامج (EQUIP) لتعزيز جودة خدمات الصحة النفسية",
+      "title_ar": "وزارة الصحة تُطلق تدريباً لإعداد مدربين على برنامج (EQUIP) لتعزيز جودة خدمات الصحة النفسية",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D9%8F%D8%B7%D9%84%D9%82-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D9%8B-%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D8%AF%D8%B1%D8%A8%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%28equip%29-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AC%D9%88%D8%AF%D8%A9-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A%D8%A9",
+      "published": "2026-12-15",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-17T00:03:12+00:00",
+      "topic": "workforce",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "وزير الصحة يبحث مع وفد «جايكا» اليابانية احتياجات القطاع الصحي ودعم جهود إعادة الإعمار",
+      "title_ar": "وزير الصحة يبحث مع وفد «جايكا» اليابانية احتياجات القطاع الصحي ودعم جهود إعادة الإعمار",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%88%D9%81%D8%AF-%C2%AB%D8%AC%D8%A7%D9%8A%D9%83%D8%A7%C2%BB-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D9%88%D8%AF%D8%B9%D9%85-%D8%AC%D9%87%D9%88%D8%AF-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%85%D8%A7%D8%B1",
+      "published": "2026-12-15",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-17T00:03:12+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "افتتاح مركز الشاغور الصحي في دمشق بعد إعادة تأهيله",
       "title_ar": "افتتاح مركز الشاغور الصحي في دمشق بعد إعادة تأهيله",
@@ -12,7 +60,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-16T02:17:53+00:00",
+      "verified_at": "2026-12-17T00:03:12+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دمشق",
@@ -28,7 +76,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-16T02:17:53+00:00",
+      "verified_at": "2026-12-17T00:03:12+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -44,7 +92,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-16T02:17:53+00:00",
+      "verified_at": "2026-12-17T00:03:12+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "حلب",
@@ -60,7 +108,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-16T02:17:53+00:00",
+      "verified_at": "2026-12-17T00:03:12+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "درعا",
@@ -716,7 +764,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-16T17:12:46+00:00",
+      "verified_at": "2026-12-17T00:03:14+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
@@ -876,7 +924,7 @@
       "source": "Syrian American Medical Society (SAMS)",
       "source_id": "sams-news",
       "verification_version": 2,
-      "verified_at": "2026-12-16T17:12:44+00:00",
+      "verified_at": "2026-12-17T00:03:11+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
@@ -912,54 +960,6 @@
       "topic": "public-health",
       "evidence": {
         "geography": "حمص",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "مديريتا صحة دمشق وريفها تنظمان يوماً علمياً حول مرض السكري",
-      "title_ar": "مديريتا صحة دمشق وريفها تنظمان يوماً علمياً حول مرض السكري",
-      "language": "ar",
-      "url": "https://sana.sy/health/2648111/",
-      "published": "2026-11-29",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "hospitals",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "وزير الصحة يبحث مع السفير السعودي تعزيز التعاون في القطاع الصحي",
-      "title_ar": "وزير الصحة يبحث مع السفير السعودي تعزيز التعاون في القطاع الصحي",
-      "language": "ar",
-      "url": "https://moh.gov.sy/news/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
-      "published": "2026-11-29",
-      "source": "Syrian Ministry of Health",
-      "source_id": "sy-moh-news",
-      "verification_version": 2,
-      "verified_at": "2026-12-06T00:01:46+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "سورية",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "الاستجابة لحملة شلل الأطفال في دير الزور",
-      "title_ar": "الاستجابة لحملة شلل الأطفال في دير الزور",
-      "language": "ar",
-      "url": "https://moh.gov.sy/news/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D9%84%D8%AD%D9%85%D9%84%D8%A9-%D8%B4%D9%84%D9%84-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1",
-      "published": "2026-11-29",
-      "source": "Syrian Ministry of Health",
-      "source_id": "sy-moh-news",
-      "verification_version": 2,
-      "verified_at": "2026-12-02T21:31:45+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دير الزور",
         "type": "publisher-headline"
       }
     }

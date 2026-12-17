@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-16T17:14:03+00:00",
+  "checked_at": "2026-12-17T00:03:35+00:00",
   "sources": [
     {
       "id": "drc-jobs",
       "kind": "jobs",
       "state": "error",
-      "checked_at": "2026-12-16T17:12:51+00:00",
+      "checked_at": "2026-12-17T00:03:18+00:00",
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0
     },
@@ -13,7 +13,7 @@
       "id": "ida-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-16T17:13:02+00:00",
+      "checked_at": "2026-12-17T00:03:35+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -22,7 +22,7 @@
       "id": "ida-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:47+00:00",
+      "checked_at": "2026-12-17T00:03:13+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -31,7 +31,7 @@
       "id": "nrc-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:48+00:00",
+      "checked_at": "2026-12-17T00:03:14+00:00",
       "fetched": 26,
       "accepted": 22,
       "latest_published": "2026-12-16"
@@ -40,7 +40,7 @@
       "id": "reliefweb-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:50+00:00",
+      "checked_at": "2026-12-17T00:03:15+00:00",
       "fetched": 20,
       "accepted": 20,
       "latest_published": "2026-12-16"
@@ -49,7 +49,7 @@
       "id": "sams-jobs",
       "kind": "jobs",
       "state": "ok",
-      "checked_at": "2026-12-16T17:13:08+00:00",
+      "checked_at": "2026-12-17T00:03:34+00:00",
       "fetched": 553,
       "accepted": 1,
       "latest_published": "2026-12-16"
@@ -58,7 +58,7 @@
       "id": "sams-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:44+00:00",
+      "checked_at": "2026-12-17T00:03:11+00:00",
       "fetched": 10,
       "accepted": 3,
       "latest_published": "2026-11-29"
@@ -67,7 +67,7 @@
       "id": "sana-health",
       "kind": "news",
       "state": "error",
-      "checked_at": "2026-12-16T17:12:46+00:00",
+      "checked_at": "2026-12-17T00:03:13+00:00",
       "error": "mismatched tag: line 2, column 2",
       "accepted": 0
     },
@@ -75,7 +75,7 @@
       "id": "sarc-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:47+00:00",
+      "checked_at": "2026-12-17T00:03:14+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -83,16 +83,17 @@
     {
       "id": "sy-moh-news",
       "kind": "news",
-      "state": "error",
-      "checked_at": "2026-12-16T17:14:03+00:00",
-      "error": "<urlopen error timed out>",
-      "accepted": 0
+      "state": "ok",
+      "checked_at": "2026-12-17T00:03:12+00:00",
+      "fetched": 12,
+      "accepted": 7,
+      "latest_published": "2026-12-16"
     },
     {
       "id": "un-health",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:46+00:00",
+      "checked_at": "2026-12-17T00:03:13+00:00",
       "fetched": 30,
       "accepted": 0,
       "latest_published": null
@@ -101,7 +102,7 @@
       "id": "uossm-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:46+00:00",
+      "checked_at": "2026-12-17T00:03:13+00:00",
       "fetched": 10,
       "accepted": 0,
       "latest_published": null
@@ -110,7 +111,7 @@
       "id": "who-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:46+00:00",
+      "checked_at": "2026-12-17T00:03:13+00:00",
       "fetched": 83,
       "accepted": 0,
       "latest_published": null
@@ -119,7 +120,7 @@
       "id": "who-syria-news",
       "kind": "news",
       "state": "ok",
-      "checked_at": "2026-12-16T17:12:46+00:00",
+      "checked_at": "2026-12-17T00:03:14+00:00",
       "fetched": 10,
       "accepted": 3,
       "latest_published": "2026-11-30"
