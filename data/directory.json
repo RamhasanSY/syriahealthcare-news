@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:42:13+00:00",
+  "updated": "2026-12-18T21:58:06+00:00",
   "source": "https://syriahc.com/",
   "items": [
     {
@@ -3769,6 +3769,16 @@
       "name_ar": "مشفى الحكمة",
       "city_ar": "إدلب",
       "url": "https://syriahc.com/hospitals.html?q=Alhekma%20Hospital"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "Aram Hospital",
+      "city": "Idlib",
+      "name_ar": "مشفى آرام التخصصي",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/hospitals.html?q=Aram%20Hospital"
     },
     {
       "kind": "hospitals",
