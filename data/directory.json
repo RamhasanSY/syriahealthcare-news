@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:58:06+00:00",
+  "updated": "2026-12-19T12:01:48+00:00",
   "source": "https://syriahc.com/",
   "items": [
     {
@@ -3681,6 +3681,16 @@
       "name_ar": "عيادة جراحة الوجه والفكين وزراعة الاسنان",
       "city_ar": "إدلب",
       "url": "https://syriahc.com/dentists.html?q=Maxillofacial%20Surgery%20%26%20Dental%20Implant%20Clinic"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Yazan Alhayani dental clinic",
+      "city": "Idlib",
+      "name_ar": "عيادة د. يزن الحياني",
+      "city_ar": "إدلب",
+      "url": "https://syriahc.com/dentists.html?q=Yazan%20Alhayani%20dental%20clinic"
     },
     {
       "kind": "dentists",
