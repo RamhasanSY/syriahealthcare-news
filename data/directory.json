@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:11:56+00:00",
+  "updated": "2026-12-20T21:35:31+00:00",
   "source": "https://syriahc.com/",
   "items": [
     {
@@ -1719,6 +1719,16 @@
       "city": "Damascus",
       "city_ar": "دمشق",
       "url": "https://syriahc.com/dentists.html?q=Artistry%20Dental%20%26%20Cosmetic%20Clinics"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "Dental & Beauty Clinic",
+      "city": "Damascus",
+      "name_ar": "دينتال كلينك",
+      "city_ar": "دمشق",
+      "url": "https://syriahc.com/dentists.html?q=Dental%20%26%20Beauty%20Clinic"
     },
     {
       "kind": "dentists",
