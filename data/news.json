@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-22T00:33:14+00:00",
-  "checked_at": "2026-12-22T00:33:14+00:00",
+  "updated": "2026-12-22T13:58:07+00:00",
+  "checked_at": "2026-12-22T13:58:07+00:00",
   "status": "partial",
   "items": [
+    {
+      "title": "افتتاح أربعة مراكز صحية وإعادة تفعيل أقسام طبية في مستشفى معرة النعمان الوطني بإدلب",
+      "title_ar": "افتتاح أربعة مراكز صحية وإعادة تفعيل أقسام طبية في مستشفى معرة النعمان الوطني بإدلب",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%81%D8%B9%D9%8A%D9%84-%D8%A3%D9%82%D8%B3%D8%A7%D9%85-%D8%B7%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%85%D8%B9%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%A5%D8%AF%D9%84%D8%A8",
+      "published": "2026-12-21",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-22T13:57:56+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "إدلب",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "وزير الصحة الدكتور مصعب العلي عبر منصة X",
       "title_ar": "وزير الصحة الدكتور مصعب العلي عبر منصة X",
@@ -12,7 +28,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:56+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سورية",
@@ -28,7 +44,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:56+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دير الزور",
@@ -44,7 +60,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:56+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "دير الزور",
@@ -60,7 +76,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:56+00:00",
       "topic": "policy",
       "evidence": {
         "geography": "سورية",
@@ -76,7 +92,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:56+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "سورية",
@@ -92,7 +108,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:56+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "دمشق",
@@ -108,7 +124,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:56+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "حلب",
@@ -172,7 +188,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:57+00:00",
       "topic": "policy",
       "evidence": {
         "geography": "Syria",
@@ -924,7 +940,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-22T00:33:04+00:00",
+      "verified_at": "2026-12-22T13:57:57+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "Syria",
@@ -936,22 +952,6 @@
       "title_ar": "الصحة: لقاح الإنفلونزا الموسمية متوفر في عدد من ‏المراكز الصحية بالمحافظات ‏",
       "language": "ar",
       "url": "https://sana.sy/health/2649927/",
-      "published": "2026-11-30",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "دمشق",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "محاضرة توعوية بدمشق حول شلل الأطفال والوقاية منه‏",
-      "title_ar": "محاضرة توعوية بدمشق حول شلل الأطفال والوقاية منه‏",
-      "language": "ar",
-      "url": "https://sana.sy/health/2649891/",
       "published": "2026-11-30",
       "source": "Syrian Arab News Agency (SANA) — Health",
       "source_id": "sana-health",
