@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-27T22:14:48+00:00",
-  "checked_at": "2026-12-27T22:14:48+00:00",
+  "updated": "2026-12-28T16:35:22+00:00",
+  "checked_at": "2026-12-28T16:35:22+00:00",
   "status": "partial",
   "items": [
+    {
+      "title": "أبرز ما جاء في تصريح مدير إدارة الأمراض السارية وغير السارية في وزارة الصحة",
+      "title_ar": "أبرز ما جاء في تصريح مدير إدارة الأمراض السارية وغير السارية في وزارة الصحة",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D8%A7-%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D8%A7%D8%B6-%D8%A7%D9%84%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9",
+      "published": "2026-12-28",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-28T16:35:10+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "سورية",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "بهدف تعزيز الخدمات التشخيصية.. مستشفى الكسرة الوطني بدير الزور",
+      "title_ar": "بهدف تعزيز الخدمات التشخيصية.. مستشفى الكسرة الوطني بدير الزور",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%A8%D9%87%D8%AF%D9%81-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B4%D8%AE%D9%8A%D8%B5%D9%8A%D8%A9..-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%83%D8%B3%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1",
+      "published": "2026-12-27",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-28T16:35:10+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "دير الزور",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "افتتاح قسم الإسعاف والعناية الإسعافية في مستشفى إزرع الوطني بعد إعادة تأهيله",
+      "title_ar": "افتتاح قسم الإسعاف والعناية الإسعافية في مستشفى إزرع الوطني بعد إعادة تأهيله",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A5%D8%B3%D8%B9%D8%A7%D9%81-%D9%88%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B9%D8%A7%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A5%D8%B2%D8%B1%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%A3%D9%87%D9%8A%D9%84%D9%87",
+      "published": "2026-12-27",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-28T16:35:10+00:00",
+      "topic": "hospitals",
+      "evidence": {
+        "geography": "درعا",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "وزارة الصحة: الإنفلونزا الموسمية من النمط A(H1N1) الأكثر انتشاراً حالياً في سورية",
       "title_ar": "وزارة الصحة: الإنفلونزا الموسمية من النمط A(H1N1) الأكثر انتشاراً حالياً في سورية",
@@ -12,7 +60,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-27T22:14:38+00:00",
+      "verified_at": "2026-12-28T16:35:10+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -28,7 +76,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-27T22:14:38+00:00",
+      "verified_at": "2026-12-28T16:35:10+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "حمص",
@@ -44,7 +92,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-27T22:14:38+00:00",
+      "verified_at": "2026-12-28T16:35:10+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "حمص",
@@ -60,7 +108,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-27T22:14:38+00:00",
+      "verified_at": "2026-12-28T16:35:10+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "حمص",
@@ -76,7 +124,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-27T22:14:38+00:00",
+      "verified_at": "2026-12-28T16:35:10+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "درعا",
@@ -92,7 +140,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-27T22:14:38+00:00",
+      "verified_at": "2026-12-28T16:35:10+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "دير الزور",
@@ -284,7 +332,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-27T22:14:39+00:00",
+      "verified_at": "2026-12-28T16:35:13+00:00",
       "topic": "policy",
       "evidence": {
         "geography": "Syria",
@@ -912,54 +960,6 @@
       "topic": "public-health",
       "evidence": {
         "geography": "حمص",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "صحة درعا تحدِّد الفئات ذات الأولوية للحصول على لقاح الإنفلونزا الموسمية",
-      "title_ar": "صحة درعا تحدِّد الفئات ذات الأولوية للحصول على لقاح الإنفلونزا الموسمية",
-      "language": "ar",
-      "url": "https://sana.sy/health/2651556/",
-      "published": "2026-12-02",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "درعا",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "صحة حمص تطلق فعالية “كن مسعفاً” لتعزيز مهارات الإسعافات الأولية",
-      "title_ar": "صحة حمص تطلق فعالية “كن مسعفاً” لتعزيز مهارات الإسعافات الأولية",
-      "language": "ar",
-      "url": "https://sana.sy/video/2651541/",
-      "published": "2026-12-02",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "workforce",
-      "evidence": {
-        "geography": "حمص",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "«عباءة إخفاء» طبية.. ابتكار أمريكي يمهد لعلاج السكري دون مثبطات المناعة",
-      "title_ar": "«عباءة إخفاء» طبية.. ابتكار أمريكي يمهد لعلاج السكري دون مثبطات المناعة",
-      "language": "ar",
-      "url": "https://sana.sy/health/2651169/",
-      "published": "2026-12-02",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "public-health",
-      "evidence": {
-        "geography": "الرقة",
         "type": "publisher-headline"
       }
     }
