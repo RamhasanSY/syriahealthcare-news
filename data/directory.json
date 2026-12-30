@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:17:13+00:00",
+  "updated": "2026-12-30T23:37:17+00:00",
   "source": "https://syriahc.com/",
   "items": [
     {
@@ -4753,16 +4753,6 @@
       "kind": "hospitals",
       "type": "Hospital or clinic",
       "type_ar": "مشفى أو عيادة",
-      "name": "unmarked",
-      "city": "Rif Dimashq",
-      "name_ar": "unmarked",
-      "city_ar": "ريف دمشق",
-      "url": "https://syriahc.com/hospitals.html?q=unmarked"
-    },
-    {
-      "kind": "hospitals",
-      "type": "Hospital or clinic",
-      "type_ar": "مشفى أو عيادة",
       "name": "Yahya Hospital",
       "city": "Rif Dimashq",
       "name_ar": "مشفى يحيى التخصصي",
@@ -5108,6 +5098,16 @@
       "name_ar": "مشفى دوما - المؤقت",
       "city_ar": "ريف دمشق",
       "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D9%88%D9%85%D8%A7%20-%20%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA"
+    },
+    {
+      "kind": "hospitals",
+      "type": "Hospital or clinic",
+      "type_ar": "مشفى أو عيادة",
+      "name": "مشفى دوما الوطني",
+      "city": "Rif Dimashq",
+      "name_ar": "مشفى دوما الوطني",
+      "city_ar": "ريف دمشق",
+      "url": "https://syriahc.com/hospitals.html?q=%D9%85%D8%B4%D9%81%D9%89%20%D8%AF%D9%88%D9%85%D8%A7%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
     },
     {
       "kind": "hospitals",
