@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-29T23:35:30+00:00",
-  "checked_at": "2026-12-29T23:35:30+00:00",
+  "updated": "2026-12-30T14:17:11+00:00",
+  "checked_at": "2026-12-30T14:17:11+00:00",
   "status": "partial",
   "items": [
+    {
+      "title": "صحة حماة تستكمل توزيع مستلزمات الحملة الوطنية للتلقيح ضد شلل الأطفال",
+      "title_ar": "صحة حماة تستكمل توزيع مستلزمات الحملة الوطنية للتلقيح ضد شلل الأطفال",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%B5%D8%AD%D8%A9-%D8%AD%D9%85%D8%A7%D8%A9-%D8%AA%D8%B3%D8%AA%D9%83%D9%85%D9%84-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%84%D9%82%D9%8A%D8%AD-%D8%B6%D8%AF-%D8%B4%D9%84%D9%84-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84",
+      "published": "2026-12-30",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-30T14:17:03+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "حماة",
+        "type": "publisher-headline"
+      }
+    },
+    {
+      "title": "اختتام حملة الكشف المبكر عن سرطان الثدي لعام 2026",
+      "title_ar": "اختتام حملة الكشف المبكر عن سرطان الثدي لعام 2026",
+      "language": "ar",
+      "url": "https://moh.gov.sy/news/%D8%A7%D8%AE%D8%AA%D8%AA%D8%A7%D9%85-%D8%AD%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D8%A8%D9%83%D8%B1-%D8%B9%D9%86-%D8%B3%D8%B1%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D8%AB%D8%AF%D9%8A-%D9%84%D8%B9%D8%A7%D9%85-2026",
+      "published": "2026-12-29",
+      "source": "Syrian Ministry of Health",
+      "source_id": "sy-moh-news",
+      "verification_version": 2,
+      "verified_at": "2026-12-30T14:17:03+00:00",
+      "topic": "public-health",
+      "evidence": {
+        "geography": "دمشق",
+        "type": "publisher-headline"
+      }
+    },
     {
       "title": "وزارة الصحة تغلق 30 مركزاً طبياً خاصاً لمخالفتها الأنظمة والتراخيص",
       "title_ar": "وزارة الصحة تغلق 30 مركزاً طبياً خاصاً لمخالفتها الأنظمة والتراخيص",
@@ -12,7 +44,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:19+00:00",
+      "verified_at": "2026-12-30T14:17:03+00:00",
       "topic": "workforce",
       "evidence": {
         "geography": "سورية",
@@ -28,7 +60,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:19+00:00",
+      "verified_at": "2026-12-30T14:17:03+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "درعا",
@@ -44,7 +76,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:19+00:00",
+      "verified_at": "2026-12-30T14:17:03+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "حلب",
@@ -60,7 +92,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:19+00:00",
+      "verified_at": "2026-12-30T14:17:03+00:00",
       "topic": "public-health",
       "evidence": {
         "geography": "سورية",
@@ -76,7 +108,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:19+00:00",
+      "verified_at": "2026-12-30T14:17:03+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "دير الزور",
@@ -92,7 +124,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:19+00:00",
+      "verified_at": "2026-12-30T14:17:03+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "درعا",
@@ -108,7 +140,7 @@
       "source": "Syrian Ministry of Health",
       "source_id": "sy-moh-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:19+00:00",
+      "verified_at": "2026-12-30T14:17:03+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "سورية",
@@ -380,7 +412,7 @@
       "source": "WHO — Syria office",
       "source_id": "who-syria-news",
       "verification_version": 2,
-      "verified_at": "2026-12-29T23:35:20+00:00",
+      "verified_at": "2026-12-30T14:17:05+00:00",
       "topic": "policy",
       "evidence": {
         "geography": "Syria",
@@ -925,38 +957,6 @@
       "source_id": "sana-health",
       "verification_version": 2,
       "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "hospitals",
-      "evidence": {
-        "geography": "الرقة",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "الصحة تسوّي أوضاع 90 طالباً من مدرسة التمريض والقبالة في صيدا",
-      "title_ar": "الصحة تسوّي أوضاع 90 طالباً من مدرسة التمريض والقبالة في صيدا",
-      "language": "ar",
-      "url": "https://sana.sy/governorates/daraa/2652889/",
-      "published": "2026-12-03",
-      "source": "Syrian Arab News Agency (SANA) — Health",
-      "source_id": "sana-health",
-      "verification_version": 2,
-      "verified_at": "2026-12-09T20:55:07+00:00",
-      "topic": "workforce",
-      "evidence": {
-        "geography": "درعا",
-        "type": "publisher-headline"
-      }
-    },
-    {
-      "title": "افتتاح عدد من الأقسام والمنشآت الطبية التخصصية في مدينة الرقة",
-      "title_ar": "افتتاح عدد من الأقسام والمنشآت الطبية التخصصية في مدينة الرقة",
-      "language": "ar",
-      "url": "https://moh.gov.sy/news/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%82%D8%B3%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D8%A9",
-      "published": "2026-12-03",
-      "source": "Syrian Ministry of Health",
-      "source_id": "sy-moh-news",
-      "verification_version": 2,
-      "verified_at": "2026-12-08T18:21:07+00:00",
       "topic": "hospitals",
       "evidence": {
         "geography": "الرقة",
