@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:55:58+00:00",
+  "updated": "2027-01-01T23:35:35+00:00",
   "source": "https://syriahc.com/",
   "items": [
     {
@@ -410,6 +410,15 @@
       "city": "Aleppo",
       "city_ar": "حلب",
       "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%AD%D9%85%D8%AF%20%D8%AC%D9%85%D8%A7%D9%84%20%D9%83%D8%A7%D8%B4%D9%88%D8%B1"
+    },
+    {
+      "kind": "dentists",
+      "type": "Dentist",
+      "type_ar": "طبيب أسنان",
+      "name": "مخبر غولد تعويضات سنيه",
+      "city": "Aleppo",
+      "city_ar": "حلب",
+      "url": "https://syriahc.com/dentists.html?q=%D9%85%D8%AE%D8%A8%D8%B1%20%D8%BA%D9%88%D9%84%D8%AF%20%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D8%A7%D8%AA%20%D8%B3%D9%86%D9%8A%D9%87"
     },
     {
       "kind": "hospitals",
